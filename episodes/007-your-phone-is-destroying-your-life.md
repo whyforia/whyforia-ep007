@@ -12,6 +12,7 @@ a3b. A report from the app-tracking company Sensor Tower put a number on it for 
 a4. The average smartphone user now spends three point six hours a day inside the apps on their phone.
 a4b. That's more than thirteen minutes out of every waking hour. Every hour you're awake, a fifth of it goes into a glass rectangle.
 a5. If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night.
+a5b. Not in one go. In minutes. In waiting rooms, in bed, at red lights, at dinner.
 a6. So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one.
 a7. And at the end, the part almost nobody tells you: who built this, and the one experiment that shows how fast it can be undone.
 
@@ -24,6 +25,7 @@ b3b. That's the strange part. Dan doesn't love his phone. Most days he doesn't e
 b4. MAYA (December 2026, with a cake): "Happy birthday to… you're not even listening."
 b5. The first thing the phone takes isn't big. It's sleep.
 b6. Six in ten adults under thirty say their phone hurts their sleep.
+b6b. And sleep is where everything else starts. A tired brain reaches for the easiest thing in the room. For Dan, that's always the phone.
 b7. So Dan's twenties go like this: late nights, tired mornings, and a feed that's always one swipe longer than he planned.
 b7b. MAYA (2029, at the door of a friend's wedding): "Everyone's dancing, Dan. Put it away for one song."
 b7c. He does. For about half of one song.
@@ -51,9 +53,11 @@ d3. To be fair, the phone isn't the only reason. Longer work hours, empty town s
 d4. But every hour has to come from somewhere. And Dan's come from the same place every time.
 d4b. Dan's best friend from college stops texting in 2047. Not after a fight. There just wasn't a next time.
 d4c. Another friend invites him to a birthday in 2053. He means to go. He watches the photos the next morning instead.
+d4d. Nobody stops being his friend. They just stop expecting him.
 d5. MAYA (March 2044, dressed in black): "It's your mother's funeral, Dan. Get up."
 d6. DAUGHTER (June 2051): "I'm leaving for college tomorrow. You'll call, right?"
 d7. He nods. Without looking up.
+d7b. The front door closes behind her. He doesn't hear it.
 d8. And this is where most videos would stop and blame Dan. But there's a reason it's so hard to put down. Someone designed it that way.
 
 ## 4. Who built the sofa
@@ -68,6 +72,7 @@ e6. The jury heard Meta's own internal words: "If we wanna win big with teens, w
 e6b. The day before, a jury in New Mexico ordered Meta to pay three hundred and seventy-five million dollars for misleading people about how safe its apps were.
 e7. As of the date this video was made, both companies are appealing.
 e8. So the honest version is this. You're not weak. You're up against some of the best-funded engineering on Earth, and its job is to make "one more" feel free.
+e8b. Knowing that doesn't fix anything. But it changes the question. Not "what's wrong with me?" but "what was this built to do?"
 
 ## 5. The part nobody tells you
 f0. Now, the other side. Because this channel doesn't do panic.
@@ -91,6 +96,7 @@ g2. January 2079. A hospital room. Maya's hair is white now.
 g3. MAYA: "I used to wait for you to look up."
 g3b. She isn't angry. That's what makes it hurt. She stopped being angry years ago.
 g4. February 2082. Dan is eighty. The house is quiet. The sofa is the same.
+g4b. He picks up the phone out of habit. Nothing new. There hasn't been for a while.
 g5. The screen says: You've reached the end of your feed.
 g6. Eight years. Not taken in one day. Taken one minute at a time.
 
@@ -100,4 +106,5 @@ h1. MAYA: "We're going to be late."
 h2. This time, Dan puts the phone face down.
 h3. "Coming."
 h4. You don't have to throw your phone away. You just have to notice the minute. Because the whole timeline is made of them.
+h4b. Tonight, try one small thing. When someone talks to you, turn the phone face down. Just once.
 h5. If this hit a little close, watch our video on why Gen Z isn't having kids next. It's on screen now. And subscribe — we explain the real why behind what your generation gets blamed for.

@@ -38,6 +38,10 @@
   "text": "If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night."
  },
  {
+  "id": "a5b",
+  "text": "Not in one go. In minutes. In waiting rooms, in bed, at red lights, at dinner."
+ },
+ {
   "id": "a6",
   "text": "So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one."
  },
@@ -82,6 +86,10 @@
  {
   "id": "b6",
   "text": "Six in ten adults under thirty say their phone hurts their sleep."
+ },
+ {
+  "id": "b6b",
+  "text": "And sleep is where everything else starts. A tired brain reaches for the easiest thing in the room. For Dan, that's always the phone."
  },
  {
   "id": "b7",
@@ -208,6 +216,10 @@
   "text": "Another friend invites him to a birthday in twenty fifty-three. He means to go. He watches the photos the next morning instead."
  },
  {
+  "id": "d4d",
+  "text": "Nobody stops being his friend. They just stop expecting him."
+ },
+ {
   "id": "d5",
   "text": "It's your mother's funeral, Dan. Get up.",
   "base": "Savannah_en-American_F_1",
@@ -230,6 +242,10 @@
  {
   "id": "d7",
   "text": "He nods. Without looking up."
+ },
+ {
+  "id": "d7b",
+  "text": "The front door closes behind her. He doesn't hear it."
  },
  {
   "id": "d8",
@@ -278,6 +294,10 @@
  {
   "id": "e8",
   "text": "So the honest version is this. You're not weak. You're up against some of the best-funded engineering on Earth, and its job is to make \"one more\" feel free."
+ },
+ {
+  "id": "e8b",
+  "text": "Knowing that doesn't fix anything. But it changes the question. Not \"what's wrong with me?\" but \"what was this built to do?\""
  },
  {
   "id": "f0",
@@ -370,6 +390,10 @@
   "text": "February twenty eighty-two. Dan is eighty. The house is quiet. The sofa is the same."
  },
  {
+  "id": "g4b",
+  "text": "He picks up the phone out of habit. Nothing new. There hasn't been for a while."
+ },
+ {
   "id": "g5",
   "text": "The screen says: You've reached the end of your feed."
  },
@@ -409,6 +433,10 @@
  {
   "id": "h4",
   "text": "You don't have to throw your phone away. You just have to notice the minute. Because the whole timeline is made of them."
+ },
+ {
+  "id": "h4b",
+  "text": "Tonight, try one small thing. When someone talks to you, turn the phone face down. Just once."
  },
  {
   "id": "h5",
