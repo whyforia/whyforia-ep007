@@ -314,7 +314,7 @@ def a0b(ctx, t, d):
 @shot("a1")
 def a1(ctx, t, d):
     # "We're going to be late." — Maya from the doorway, the sofa in front of her
-    with cam(ctx, t, d, 1.05, 1.0, (700, 560), (720, 560)):
+    with cam(ctx, t, d, 1.05, 1.01, (930, 560), (960, 560)):
         x = living(ctx, t, 2026, night=True, sofa_x=900, sofa_w=560)
         dan_on_sofa(ctx, t, DAN, x, mouth="flat")
         door(ctx, 320, FY, 250, 560, hexc("C9965F"), open_k=0.7, light=hexc("FFE7B0"))
@@ -367,9 +367,23 @@ def a3b(ctx, t, d):
         rrect(ctx, -260, -120 + k * 80, 520 * (0.4 + 0.12 * k), 40, 12)
         fillstroke(ctx, (CORAL, SKYB, GOLD, MINT, PINK)[k], 5)
     ctx.restore()
-    for k in range(3):
-        ang = t * 1.5 + k * 2.1
-        bigphone(ctx, t, 960 + 650 * math.cos(ang), 540 + 300 * math.sin(ang), 0.25, ang * 0.2)
+    for k in range(4):
+        side = -1 if k % 2 else 1
+        bigphone(ctx, t, 960 + side * (600 + 40 * (k // 2)), 300 + 380 * (k // 2) + 30 * math.sin(t * 2 + k),
+                 0.25, side * 0.3 + 0.1 * math.sin(t + k))
+
+
+@shot("a3b", 1)
+def a3b1(ctx, t, d):
+    # they count real phones: a grid of anonymous phones lighting up one by one, a counter running
+    grad(ctx, hexc("1E2140"), hexc("2E2A5C"))
+    n = int(clamp((t - 0.2) / 2.4) * 60)
+    for k in range(60):
+        x = 210 + (k % 12) * 136
+        y = 330 + (k // 12) * 136
+        rrect(ctx, x - 30, y - 50, 60, 100, 12)
+        fillstroke(ctx, SCREEN if k < n else hexc("3A3F5C"), 4)
+    label(ctx, "MILLIONS OF PHONES, COUNTED", 960, 190, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.2))
 
 
 @shot("a4")
@@ -600,13 +614,33 @@ def b3(ctx, t, d):
     label(ctx, "REALLY CUT BACK", 1160, 330, 70, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.9))
 
 
+@shot("b3", 1)
+def b3p1(ctx, t, d):
+    # trying to cut back: the time-limit pop-up, and the thumb choosing IGNORE
+    grad(ctx, hexc("FFB23F"), hexc("FF6B5A"))
+    phone(ctx, 960, 560, 1.2, 0.0, screen=hexc("F4F1FF"))
+    with screen_clip(ctx, 960, 560, 1.2, 0.0):
+        rrect(ctx, -140, -120, 280, 240, 24)
+        fillstroke(ctx, WHITE, 5)
+        text(ctx, "TIME LIMIT", 0, -60, INK, align="center", face="Bebas Neue", size=46, bold=False)
+        text(ctx, "REACHED", 0, -14, INK, align="center", face="Bebas Neue", size=46, bold=False)
+        hit = t > 1.4
+        rrect(ctx, -120, 30, 110, 60, 14)
+        fillstroke(ctx, MINT, 4)
+        text(ctx, "OK", -65, 74, INK, align="center", face="Bebas Neue", size=38, bold=False)
+        rrect(ctx, 10, 30, 110, 60, 14)
+        fillstroke(ctx, CORAL if hit else hexc("FFD0C8"), 4)
+        text(ctx, "IGNORE", 65, 74, WHITE if hit else INK, align="center", face="Bebas Neue", size=34, bold=False)
+    big(ctx, t, "ONE MORE MINUTE", 960, 160, 100, WHITE, at=1.6)
+
+
 @shot("b3b")
 def b3b(ctx, t, d):
     # Dan doesn't love the phone: bored face, thumb on autopilot
     with cam(ctx, t, d, 1.0, 1.04, (960, 540), (980, 540)):
         x = living(ctx, t, 2027, night=True, pics=("friends",))
         dan_on_sofa(ctx, t, DAN, x, mouth="sad", look=(0.6, 0.6), brow="sad")
-    thought(ctx, t, 1440, 200, 360, 130, "...BORED", a=k_(t, 0.5), size=54)
+    thought(ctx, t, 1440, 200, 420, 140, "...BORED", a=k_(t, 0.5), size=50)
     datestamp(ctx, t, "MARCH 2027")
 
 
@@ -618,7 +652,7 @@ def b3c(ctx, t, d):
     for k in range(3):
         circle(ctx, 1260, 860 - ((t * 400 + k * 140) % 420), 16)
         fillstroke(ctx, SK_D, 5)
-    label(ctx, "NO BOTTOM", 960, 1010, 70, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.4))
+    label(ctx, "NO BOTTOM", 1500, 560, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.4))
 
 
 @shot("b4")
@@ -997,6 +1031,39 @@ def c6c(ctx, t, d):
     line(ctx, [(960, 0), (960, H)], 14, INK)
 
 
+@shot("c6c", 1)
+def c6c1(ctx, t, d):
+    # a child's crayon drawing on the fridge: mum, me, and dad with a glowing rectangle for a face
+    grad(ctx, hexc("EAF4FF"), hexc("D2E6FF"))
+    rrect(ctx, 460, 80, 1000, 1100, 40)
+    fillstroke(ctx, hexc("F4F7FA"), 9)
+    card(ctx, 960, 560, 780, 560, PAPER, rot=0.03)
+    circle(ctx, 1290, 300, 26)
+    fillstroke(ctx, CORAL, 5)
+    for k, (x, c, ph) in enumerate(((760, PINK, False), (960, GOLD, False), (1160, BLUE, True))):
+        hy = 470 if k != 1 else 560
+        line(ctx, [(x, hy + 60), (x, hy + 200)], 9, c)
+        line(ctx, [(x - 60, hy + 110), (x + 60, hy + 110)], 9, c)
+        line(ctx, [(x, hy + 200), (x - 40, hy + 280)], 9, c)
+        line(ctx, [(x, hy + 200), (x + 40, hy + 280)], 9, c)
+        circle(ctx, x, hy, 52)
+        fillstroke(ctx, WHITE, 6)
+        if ph:
+            rrect(ctx, x - 40, hy - 50, 80, 110, 12)
+            fillstroke(ctx, SCREEN, 6)
+            glowc(ctx, x, hy, 90, SCREEN, 0.4 + 0.2 * math.sin(t * 4))
+        else:
+            for ex in (-16, 16):
+                circle(ctx, x + ex, hy - 8, 6)
+                rgba(ctx, INK)
+                ctx.fill()
+            ctx.new_path()
+            ctx.arc(x, hy + 10, 18, 0.2, math.pi - 0.2)
+            outline(ctx, 5)
+            ctx.stroke()
+    label(ctx, "MY FAMILY", 960, 380, 60, CORAL, face="Fredoka", shadow=False, a=k_(t, 0.2))
+
+
 @shot("c7")
 def c7(ctx, t, d):
     # "Daddy, will you walk me to school?" — she stands by the door with her school bag
@@ -1038,6 +1105,21 @@ def d0(ctx, t, d):
     friend_wall(ctx, t, clamp((t - 0.5) / 3.0))
     big(ctx, t, "THEY JUST FADE.", 960, 900, 130, WHITE, at=1.6)
     datestamp(ctx, t, "2044")
+
+
+@shot("d0", 1)
+def d0p1(ctx, t, d):
+    # nights out with friends, year by year: the bars get shorter, nobody storms off
+    grad(ctx, hexc("6A4E86"), hexc("8A6A9E"))
+    yrs = (2036, 2038, 2040, 2042, 2044)
+    for k, y in enumerate(yrs):
+        g = ease_out(clamp((t - 0.2 - 0.25 * k) / 0.6))
+        hgt = (520 - 95 * k) * g
+        x = 420 + k * 270
+        rrect(ctx, x - 80, 900 - hgt, 160, max(hgt, 1), 18)
+        fillstroke(ctx, (GOLD, CORAL, PINK, SKYB, MINT)[k], 6)
+        label(ctx, str(y), x, 980, 60, WHITE, face="Bebas Neue", bold=False)
+    label(ctx, "NIGHTS OUT WITH FRIENDS", 960, 170, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.1))
 
 
 @shot("d1")
@@ -1139,6 +1221,31 @@ def d4(ctx, t, d):
     bigphone(ctx, t, 1500, 760, 0.35, 0.1)
 
 
+@shot("d4", 1)
+def d4p1(ctx, t, d):
+    # a day is 24 hours: the phone slice of the clock grows, the friends slice shrinks
+    grad(ctx, hexc("2A9D8F"), hexc("1E6F68"))
+    g = ease_in_out(clamp((t - 0.3) / 2.0))
+    cx, cy, r = 960, 560, 330
+    parts = (("SLEEP", 8, hexc("7B3FF2")), ("WORK", 9, GOLD), ("PHONE", 3.6 + 1.0 * g, SKYB),
+             ("FRIENDS", 1.0 - 0.8 * g, PINK))
+    rest = 24 - sum(p[1] for p in parts)
+    a0 = -math.pi / 2
+    for nm, h, c in parts + (("", rest, hexc("CFE8E4")),):
+        a1 = a0 + TAU * h / 24
+        ctx.new_path()
+        ctx.move_to(cx, cy)
+        ctx.arc(cx, cy, r, a0, a1)
+        ctx.close_path()
+        fillstroke(ctx, c, 6)
+        if nm and h > 1.5:
+            am = (a0 + a1) / 2
+            label(ctx, nm, cx + 0.62 * r * math.cos(am), cy + 0.62 * r * math.sin(am) + 20, 50, WHITE,
+                  face="Bebas Neue", bold=False)
+        a0 = a1
+    big(ctx, t, "24 HOURS", 960, 130, 100, WHITE, at=0.1)
+
+
 @shot("d4b")
 def d4b(ctx, t, d):
     # the best friend's texts thin out: a chat log with dates getting further apart, last one 2047
@@ -1168,7 +1275,7 @@ def d4b1(ctx, t, d):
     fillstroke(ctx, hexc("A9D18E"), 6)
     walk(DAN45, ctx, t, d, 860, 420, 880, look=(-1, 0), mouth="flat")
     walk(FRIEND, ctx, t, d, 1060, 1500, 880, look=(1, 0), mouth="flat")
-    label(ctx, "NO NEXT TIME", 960, 220, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.8))
+    label(ctx, "NO NEXT TIME", 960, 140, 90, INK, face="Bebas Neue", bold=False, shadow=False, a=k_(t, 0.8))
 
 
 @shot("d4c")
@@ -1216,7 +1323,6 @@ def n_d4d(ctx, t, d):
             circle(ctx, -110, y, 40)
             fillstroke(ctx, mix(c, GREY, 1 - fade), 4)
             text(ctx, nm, -50, y + 14, mix(INK, GREY, 1 - fade), face="Bebas Neue", size=48, bold=False)
-        text(ctx, "4 MEMBERS", 0, -320, GREY, align="center", face="Bebas Neue", size=36, bold=False)
     big(ctx, t, "STILL IN THE CHAT", 960, 120, 90, WHITE, at=0.3)
 
 
@@ -1394,6 +1500,8 @@ def e1b(ctx, t, d):
     grad(ctx, hexc("FFB23F"), hexc("FF6B5A"))
     off = (t * 260) % 140
     for k in range(-1, 9):
+        if -60 + k * 140 - off < 260:
+            continue
         rrect(ctx, 660, -60 + k * 140 - off, 600, 100, 16)
         fillstroke(ctx, (WHITE, PAPER)[k % 2], 5)
     a = 1 - clamp(t / 1.0)
@@ -1944,6 +2052,23 @@ def g2(ctx, t, d):
     datestamp(ctx, t, "JANUARY 2079")
 
 
+@shot("g2", 1)
+def g2p1(ctx, t, d):
+    # close on the blanket: her hand open, waiting; on the right, the glow of his screen
+    grad(ctx, hexc("DDEBF2"), hexc("C4D8E4"))
+    rrect(ctx, -100, 560, W + 200, 700, 60)
+    fillstroke(ctx, hexc("E9F0F5"), 8)
+    for k in range(5):
+        line(ctx, [(0, 640 + k * 90), (W, 610 + k * 90)], 3, hexc("C4D8E4"))
+    ellipse(ctx, 700, 620, 120, 70)
+    fillstroke(ctx, SK_M, 7)
+    for k in range(4):
+        ellipse(ctx, 610 + k * 55, 560 - 10 * (k == 1), 22, 44)
+        fillstroke(ctx, SK_M, 6)
+    glowc(ctx, 1600, 400, 420, SCREEN, 0.45 + 0.1 * math.sin(t * 3))
+    bigphone(ctx, t, 1600, 420, 0.7, 0.2, era=2079)
+
+
 @shot("g3")
 def g3(ctx, t, d):
     # "I used to wait for you to look up." — close on Maya, quiet, not angry
@@ -1960,6 +2085,29 @@ def g3b_(ctx, t, d):
     seat_chair(ctx, MAYA_OLD, 1300, 920, facing=1)
     fig(MAYA_OLD, ctx, t, 1300, 920, 1.0, 1, "idle", seat=True, look=(1, -0.2), mouth="flat")
     window(ctx, t, 1500, 200, w=300, h=340, night=False)
+
+
+@shot("g3b", 1)
+def g3b1(ctx, t, d):
+    # on the nightstand, an old photo: the two of them at twenty-four, by the door
+    grad(ctx, hexc("7D97AB"), hexc("5D7790"))
+    rrect(ctx, 360, 760, 1200, 60, 14)
+    fillstroke(ctx, WOOD, 8)
+    card(ctx, 960, 470, 520, 600, GOLD, rot=-0.03)
+    rrect(ctx, 740, 220, 440, 480, 10)
+    fillstroke(ctx, hexc("C7B7E6"), 6)
+    ctx.save()
+    rrect(ctx, 740, 220, 440, 480, 10)
+    ctx.clip()
+    fig(MAYA, ctx, t, 880, 700, 0.62, 1, "idle", look=(0.6, 0), mouth="smile")
+    fig(DAN, ctx, t, 1040, 700, 0.62, -1, "idle", look=(-0.6, 0), mouth="grin")
+    ctx.restore()
+    for k in range(18):
+        x = 700 + (k * 97) % 520
+        y = 200 + (k * 53) % 520
+        circle(ctx, x, y + 4 * math.sin(t + k), 3)
+        rgba(ctx, WHITE, 0.35)
+        ctx.fill()
 
 
 @shot("g4")
@@ -1990,6 +2138,17 @@ def n_g4b(ctx, t, d):
     label(ctx, "OUT OF HABIT", 960, 140, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.8))
 
 
+@shot("g4b", 1)
+def g4b1(ctx, t, d):
+    # he puts it down on the cushion; the screen fades to black; outside, the light keeps going
+    x = living(ctx, t, 2079, night=False, pics=("wedding", "grad", "mom"), dust=True, who=DAN_OLD, lamp=False)
+    fig(DAN_OLD, ctx, t, x, FY, 1.0, 1, "idle", seat=True, look=(1, -0.3), mouth="flat", brow="sad")
+    off = clamp((t - 0.5) / 1.5)
+    rrect(ctx, x + 130, FY - 150, 110, 24, 8)
+    fillstroke(ctx, mix(SCREEN, INK, off), 5)
+    datestamp(ctx, t, "FEBRUARY 2082")
+
+
 @shot("g5")
 def g5(ctx, t, d):
     # the screen: "You've reached the end of your feed."
@@ -2007,10 +2166,29 @@ def g6(ctx, t, d):
     grad(ctx, hexc("2E2A5C"), hexc("1E2140"))
     years_meter(ctx, t, 960, 930, 8.4, at=0.0)
     for k in range(6):
-        y = 120 + ((t * 300 + k * 80) % 260)
-        circle(ctx, 960, y, 10)
+        ph = ((t * 1.1 + k / 6) % 1)
+        circle(ctx, 1380 - 330 * ph, 120 + 300 * ph * ph, 12)
         rgba(ctx, SCREEN)
         ctx.fill()
+
+
+@shot("g6", 1)
+def g6p1(ctx, t, d):
+    # the road from 24 to 80, minute by minute the blue patches spread across it
+    grad(ctx, hexc("FFB23F"), hexc("FF6B5A"))
+    rrect(ctx, 160, 500, 1600, 140, 70)
+    fillstroke(ctx, hexc("3A3F5C"), 8)
+    rnd = random.Random(4)
+    n = int(clamp(t / 3.0) * 160)
+    for k in range(n):
+        px = rnd.uniform(220, 1700)
+        py = rnd.uniform(530, 610)
+        rrect(ctx, px - 9, py - 9, 18, 18, 4)
+        rgba(ctx, SCREEN)
+        ctx.fill()
+    label(ctx, "24", 160, 450, 90, WHITE, face="Bebas Neue", bold=False)
+    label(ctx, "80", 1760, 450, 90, WHITE, face="Bebas Neue", bold=False)
+    fig(DAN_OLD, ctx, t, 1640, 1060, 0.6, -1, "idle", look=(-1, -0.4), mouth="sad", brow="sad")
 
 
 # ======================================================================== 7  back to the doorway
@@ -2037,7 +2215,7 @@ def h0b(ctx, t, d):
 @shot("h1")
 def h1(ctx, t, d):
     # "We're going to be late." — the same words as the start
-    with cam(ctx, t, d, 1.0, 1.04, (720, 560), (700, 560)):
+    with cam(ctx, t, d, 1.01, 1.05, (960, 560), (930, 560)):
         x = living(ctx, t, 2026, night=True, sofa_x=900, sofa_w=560)
         dan_on_sofa(ctx, t, DAN, x, mouth="flat")
         door(ctx, 320, FY, 250, 560, hexc("C9965F"), open_k=0.7, light=hexc("FFE7B0"))
@@ -2163,3 +2341,14 @@ def h5c(ctx, t, d):
     big(ctx, t, "SUBSCRIBE", 960, 420, 180, WHITE, at=0.2)
     label(ctx, "THE REAL WHY BEHIND YOUR GENERATION", 960, 560, 60, WHITE, face="Bebas Neue", bold=False,
           a=k_(t, 0.6))
+
+
+@shot("end", 0)
+def end_0(ctx, t, d):
+    # the last seconds under the end screen: the street at night, the doorway light behind them, centre left free
+    grad(ctx, NIGHT, NIGHT2)
+    stars(ctx, t, 60, 3, 600)
+    skyline(ctx, t, 820, 3)
+    rrect(ctx, -100, 960, W + 200, 300, 0)
+    fillstroke(ctx, hexc("3A3F5C"), 6)
+    big(ctx, t, "THANKS FOR WATCHING", 960, 150, 90, WHITE, at=0.2)
