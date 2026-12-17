@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h4b",
+    "text": "Tonight, try one small thing. When someone talks to you, turn the phone face down. Just once.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 1.0,
+        "heard": "Tonight, try one small thing. When someone talks to you, turn the phone face down. Just once.",
+        "gen_s": 5.7
+      }
+    ]
+  }
+]
