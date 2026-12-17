@@ -1,0 +1,207 @@
+[
+  {
+    "id": "a0",
+    "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "a6",
+    "text": "So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "So let's watch the whole timeline every decade of Dan's life and what the screen quietly takes from each one",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "The first thing the phone takes isn't big. It's sleep.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.2,
+        "words_heard": 1.0,
+        "heard": "The first thing the phone takes isn't big, it's sleep.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Dan! Look, she's walking!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "Dan, look, she's walking.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "Daddy, will you walk me to school?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Daddy, will you walk me to school?",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "d4c",
+    "text": "Another friend invites him to a birthday in twenty fifty-three. He means to go. He watches the photos the next morning instead.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 0.87,
+        "heard": "Another friend invites him to a birthday in 2053. He means to go. He watches the photos the next morning instead.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Because the bottom of the page was a tiny moment where you decided whether to keep going. Take away the bottom, and you take away the moment.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 8.13,
+        "words_heard": 1.0,
+        "heard": "Because the bottom of the page was a tiny moment where you decided whether to keep going.  Take away the bottom.  And you take away the moment.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "Now, the other side. Because this channel doesn't do panic.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.47,
+        "words_heard": 1.0,
+        "heard": "Now the other side. Because this channel doesn't do panic.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "And ninety-one percent got better at something: their mood, their mental health, or their focus.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.812,
+        "heard": "And 91% got better at something \u2013 their mood, their mental health or their focus.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.812,
+        "heard": "And 91% got better at something \u2013 their mood, their mental health, or their focus.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.812,
+        "heard": "And 91% got better at something \u2013 their mood, their mental health or their focus.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "I used to wait for you to look up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.4,
+        "words_heard": 1.0,
+        "heard": "I used to wait for you to look up.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "Coming.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Coming here when code  Coming key",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 137,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "Coming.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]
