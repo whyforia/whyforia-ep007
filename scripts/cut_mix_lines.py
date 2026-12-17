@@ -9,7 +9,9 @@ dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", 
 print(f"audio {dur:.2f} s, timeline {T['total']:.2f} s")
 assert abs(dur - T["total"]) < 0.5, "audio and timeline do not match"
 used = {}
-for e in T["events"]:
+EV = T.get("events") or [{"kind": "voice", "id": l["id"], "t": l["start"], "dur": l["end"] - l["start"]}
+                         for l in T["lines"]]
+for e in EV:
     if e.get("kind") != "voice": continue
     k = e["id"]; s = max(0, e["t"] - 0.15); d = e["dur"] + 0.3
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", audio,
