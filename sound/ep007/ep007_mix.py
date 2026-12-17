@@ -1,6 +1,6 @@
 """Whyforia ep. 006 mix: narrator lines + a few short, quiet music moments from score.py.
 
-Usage: python3 sound/ep006/ep006_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
+Usage: python3 sound/ep007/ep007_mix.py <lines.json> <voice_dir> <out.wav> <timeline.json> [--words]
   voice_dir has <id>.wav per line (tts-lines output). --words adds per-word times (faster-whisper) to the
   timeline so the graphics can cut on the exact word.
 Output: 44.1 kHz stereo wav (master at -14 LUFS, true peak <= -1.5 dBFS via limiter + 4x oversampled check)
@@ -26,14 +26,14 @@ IDS = [l["id"] for l in LINES]
 GAP = 0.7
 SECTION_GAP = 2.0
 GAPS = {
-    "a2": 0.9, "a5": 0.8, "a6": 1.0, "a8": 1.4,
-    "b4": 0.9, "b8b": 1.0, "b9": 0.9, "b10": 1.4,
-    "c12": 0.9, "c18": 1.0, "c20": 1.1, "c21": 1.4,
-    "d3": 0.9, "d7": 1.0, "d8": 1.4,
-    "e8": 0.9, "e10": 0.9, "e11": 1.4,
-    "f4b": 0.8, "f5": 0.9, "f7": 1.2, "f8": 1.4,
-    "g2": 0.9, "g7": 0.8, "g8": 1.0, "g11": 1.4,
-    "h2": 0.9, "h4": 1.2, "h7": 1.4,
+    "a2": 1.0, "a3": 0.9, "a5": 1.0, 
+    "b4": 0.9, "b7c": 0.9,
+    "c2": 1.0,
+    "d0": 0.9, "d7": 1.0,
+    "e3": 0.9,
+    "f4": 0.9,
+    "g3": 1.0, "g3b": 1.0, "g5": 1.2,
+    "h1": 0.8, "h2": 0.8, "h3": 1.0,
 }
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 6.0        # after the last word
@@ -43,14 +43,14 @@ TAIL = 6.0        # after the last word
 # Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
 # ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
 MOMENTS = [
-    ("a0", "a3", dict(hum=.4)),                  # cold open: the two agents, the word neuralese, Microsoft
-    ("c5", "c10", dict(pulse=.3)),               # the message board fills up
-    ("c19", "c21", dict(hum=.35)),               # they stop at once; "investigators could read every message"
-    ("f5", "f7", dict(pulse=.35)),               # the number that answers the title: a year early
-    ("h1", "h7", dict(warm=.45)),                # back to the screen: for now, we can still read them
+    ("a0", "a3", dict(warm=.35)),                # cold open: Maya at the door, one more minute
+    ("c0", "c2", dict(warm=.4)),                 # the first steps he looks up too late for
+    ("d5", "d7", dict(hum=.3)),                  # the funeral, the daughter leaving for college
+    ("g2", "g6", dict(warm=.45)),                # the hospital, the end of the feed
+    ("h2", "h5", dict(warm=.45)),                # face down. "Coming." Out the door together
 ]
-BOOMS = ["a2", "f7"]                             # the word neuralese; a year early
-WHOOSH = ["b1", "c1", "d1", "e1", "f1", "g1", "h1"]   # a soft air move under each chapter stamp
+BOOMS = ["a5", "g5"]                             # eight years; the end of the feed
+WHOOSH = ["b0", "c0", "d0", "e0", "f0", "g0", "h0"]   # a soft air move under each chapter stamp
 LAYERS = ("hum", "pulse", "warm")
 FADE_IN, FADE_OUT = 3.0, 4.5
 PULSE_BPM = 64
@@ -90,7 +90,7 @@ tt = np.arange(N) / SR
 gains = {k: np.zeros(N, np.float32) for k in LAYERS}
 spans = []
 for first, last, lv in MOMENTS:
-    t0 = max(0.0, start_of[first] - (LEAD_IN if first == "a1" else 1.0))
+    t0 = max(0.0, start_of[first] - (LEAD_IN if first == "a0" else 1.0))
     t1 = end_of[last] + 0.6
     spans.append((t0, t1 + FADE_OUT))
     shape = np.clip((tt - t0) / FADE_IN, 0, 1) * np.clip((t1 + FADE_OUT - tt) / FADE_OUT, 0, 1)
