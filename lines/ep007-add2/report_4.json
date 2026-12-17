@@ -1,0 +1,17 @@
+[
+  {
+    "id": "e8b",
+    "text": "Knowing that doesn't fix anything. But it changes the question. Not \"what's wrong with me?\" but \"what was this built to do?\".",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 6.87,
+        "words_heard": 1.0,
+        "heard": "Knowing that doesn't fix anything.  But it changes the question.  Not what's wrong with me, but what was this built to do?",
+        "gen_s": 5.8
+      }
+    ]
+  }
+]
