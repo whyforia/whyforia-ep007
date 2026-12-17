@@ -19,3 +19,6 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-17 | Repo pornit; research de cerere + sugestii de căutare; titlul ales; 3 schițe de thumbnail |
 | 2026-12-17 | Thumbnail ales: **A „“JUST ONE MORE.””** (recomandarea din research), Dan bătrân (`hair_style="old"` nou în kit02) + telefonul cu „SCREEN TIME 3H 36M · 8 YEARS”. Fișa de fapte, prima trecere: `research/ep007-facts.md` (S1–S7) |
 | 2026-12-17 | Script v3 (draft → cronologie și fapte → retenție + lungime): Dan 24→80 (2026–2082), 7 capitole, ~1.300 de cuvinte |
+| 2026-12-17 | Vocea: 3 dube pe tot scriptul (v1/v2/v3), QA pe două modele, cea mai clară variantă per replică (`sound/ep007/picks.json` → `voice-tests:lines/ep007-best`); personajele cu voci proprii (Maya: Savannah, mama/fiica: Imogen, Dan: Wyatt). Primul mix ieșea 7:31 (sub 8 min) → +7 replici fără cifre noi (a5b, b6b, d4d, d7b, e8b, g4b, h4b) și pauza de bază 0,8 s: **mix ~8:18** |
+| 2026-12-18 | Grafică: `scenes_ep007.py` (~150 de desene), toate cadrele ≤ 4,9 s, 0 reframe-uri; ștampila de capitol se desenează ultima (era acoperită de fundal), data trece în dreapta sus când apare capitolul; audit_frames: 0 erori (SCALE rămas = copii lângă adulți, intenționat); audit_text_boxes corectat |
+
