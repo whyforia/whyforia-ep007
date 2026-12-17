@@ -35,7 +35,7 @@ for raw in open(SRC):
     t = re.sub(r"\b(19|20)\d\d\b", year, t)
     t = re.sub(r"\$(\d+)", r"\1 dollars", t)
     t = t.replace(" —", ",").replace("—", ",").replace("…", ",").replace("  ", " ").strip()
-    if not re.search(r"[.!?]$", t): t += "."
+    if not re.search(r"[.!?][\"”]?$", t): t += "."
     ln = {"id": lid, "text": t}
     if who:
         b, c = V[who]; ln.update(base=b, controls=c, who=who)

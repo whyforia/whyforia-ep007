@@ -46,7 +46,7 @@ c8. DAN: "Next time, sweetie."
 ## 3. The forties and fifties — 2042 to 2061
 d0. Here's what nobody notices in the middle of a life. The friends don't leave. They just fade.
 d1. Over the last twenty years, the time Americans spend with other people has dropped from forty-five minutes a day to thirty-five.
-d2. For fifteen to twenty-four year olds, it fell from an hour a day to thirty-five minutes.
+d2. For fifteen to twenty-four-year-olds, it fell from an hour a day to thirty-five minutes.
 d3. To be fair, the phone isn't the only reason. Longer work hours, empty town squares, homes so comfortable no one leaves them.
 d4. But every hour has to come from somewhere. And Dan's come from the same place every time.
 d4b. Dan's best friend from college stops texting in 2047. Not after a fight. There just wasn't a next time.
