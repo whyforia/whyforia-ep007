@@ -1,0 +1,1454 @@
+[
+ {
+  "id": "a0",
+  "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four maya is standing in the doorway with her keys",
+   "medium.en": "movember twenty twenty six dan is twenty four maya is standing in the doorway with her keys"
+  },
+  "ok": true
+ },
+ {
+  "id": "a1",
+  "text": "We're going to be late.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "we're going to be late",
+   "medium.en": "we're going to be late"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Dan lifts one finger. One more minute.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "dan lifts one finger one more minute",
+   "medium.en": "dan lifts one finger one more minute"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "Here's the thing about that minute. It never ends.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "here's the thing about that minute it never ends",
+   "medium.en": "here's the thing about that minute it never ends"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3b",
+  "text": "A report from the app-tracking company Sensor Tower put a number on it for twenty twenty-five.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "a report from the app tracking company sensor tower put a number on it for twenty twenty five",
+   "medium.en": "a report from the app tracking company sensor tower put a number on it for twenty twenty five"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "The average smartphone user now spends three point six hours a day inside the apps on their phone.",
+  "dur": 5.53,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "the average smartphone user now spends three six hours a day inside the apps on their phone",
+   "medium.en": "the average smartphone user now spends three six hours a day inside the apps on their phone"
+  },
+  "ok": false
+ },
+ {
+  "id": "a4b",
+  "text": "That's more than thirteen minutes out of every waking hour. Every hour you're awake, a fifth of it goes into a glass rectangle.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.32,
+  "heard": {
+   "large-v3": "that's more than thirteen minutes out of every waking hour every hour you're awake a fifth of it goes into a glass rectangle",
+   "medium.en": "that's more than thirteen minutes out of every waking hour every hour you're awake a fifth of it goes into a glass rectangle"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night.",
+  "dur": 8.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.44,
+  "heard": {
+   "large-v3": "if dan keeps that pace from twenty four to eighty that adds up to more than eight years eight full years every hour of them day and night",
+   "medium.en": "if dan keeps that pace from twenty four to eighty that adds up to more than eight years eight full years every hour of them day and night"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "so let's watch the whole timeline every decade of dan's life and what the screen quietly takes from each one",
+   "medium.en": "so let's watch the whole timeline every decade of dan's life and what the screen quietly takes from each one"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "And at the end, the part almost nobody tells you: who built this, and the one experiment that shows how fast it can be undone.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.61,
+  "heard": {
+   "large-v3": "and at the end the part almost nobody tells you who built this and the one experiment that shows how fast it can be undone",
+   "medium.en": "and at the end the part almost nobody tells you who built this and the one experiment that shows how fast it can be undone"
+  },
+  "ok": true
+ },
+ {
+  "id": "b0",
+  "text": "Dan is not unusual. That's the point.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "dan is not unusual that's the point",
+   "medium.en": "dan is not unusual that's the point"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "In the US, four in ten adults under thirty say they're on their phone almost constantly.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "in the us four in ten adults under thirty say they're on their phone almost constantly",
+   "medium.en": "in the us four in ten adults under thirty say they're on their phone almost constantly"
+  },
+  "ok": true
+ },
+ {
+  "id": "b2",
+  "text": "Seven in ten say they spend too much time on it.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "seven in ten say they spend too much time on it",
+   "medium.en": "seven in ten say they spend too much time on it"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "And most of them have already tried to cut back. Only one in four says it really worked.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "and most of them have already tried to cut back only one in four says it really worked",
+   "medium.en": "and most of them have already tried to cut back only one in four says it really worked"
+  },
+  "ok": false
+ },
+ {
+  "id": "b3b",
+  "text": "That's the strange part. Dan doesn't love his phone. Most days he doesn't even enjoy it. He just can't find the moment to stop.",
+  "dur": 7.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 3.27,
+  "heard": {
+   "large-v3": "that's the strange part dan doesn't love his phone most days he doesn't even enjoy it he just can't find the moment to stop",
+   "medium.en": "that's the strange part dan doesn't love his phone most days he doesn't even enjoy it he just can't find the moment to stop"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "Happy birthday to, you're not even listening.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "happy birthday to you're not even listening",
+   "medium.en": "happy birthday to you you're not even listening"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "The first thing the phone takes isn't big. It's sleep.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "the first thing the phone takes isn't big it's sleep",
+   "medium.en": "the first thing the phone takes isn't big it's sleep"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "Six in ten adults under thirty say their phone hurts their sleep.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "6"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "six in ten adults under thirty say their phone hurts their sleep",
+   "medium.en": "six in ten adults under thirty say their phone hurts their sleep"
+  },
+  "ok": false
+ },
+ {
+  "id": "b7",
+  "text": "So Dan's twenties go like this: late nights, tired mornings, and a feed that's always one swipe longer than he planned.",
+  "dur": 6.93,
+  "both_missed": [
+   "twenties"
+  ],
+  "extra_both": [
+   "s"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.03,
+  "heard": {
+   "large-v3": "so dan's s go like this late nights tired mornings and a feed that's always one swipe longer than he planned",
+   "medium.en": "so dan's s go like this late nights tired mornings and a feed that's always one swipe longer than he planned"
+  },
+  "ok": false
+ },
+ {
+  "id": "b7b",
+  "text": "Everyone's dancing, Dan. Put it away for one song.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 2.37,
+  "heard": {
+   "large-v3": "everyone's dancing dan put it away for one song",
+   "medium.en": "everyone's dancing dan put it away for one song"
+  },
+  "ok": true
+ },
+ {
+  "id": "b7c",
+  "text": "He does. For about half of one song.",
+  "dur": 2.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "he does for about half of one song",
+   "medium.en": "he does for about half of one song"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "Just wanted to hear your voice, love.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [
+   "crest",
+   "i"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 2.24,
+  "heard": {
+   "large-v3": "just wanted to hear your voice love i crest",
+   "medium.en": "just wanted to hear your voice love i crest"
+  },
+  "ok": false
+ },
+ {
+  "id": "b9",
+  "text": "He means to call back. He doesn't.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "he means to call back he doesn't",
+   "medium.en": "he means to call back he doesn't"
+  },
+  "ok": true
+ },
+ {
+  "id": "c0",
+  "text": "August twenty thirty-three. Dan is thirty-one. A baby is pulling herself up on the edge of the sofa.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "august twenty thirty three dan is thirty one a baby is pulling herself up on the edge of the sofa",
+   "medium.en": "august twenty thirty three dan is thirty one a baby is pulling herself up on the edge of the sofa"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "Dan! Look, she's walking!",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 1.72,
+  "heard": {
+   "large-v3": "dan look she's walking",
+   "medium.en": "dan look she's walking"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "He looks up. A second too late.",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "he looks up a second too late",
+   "medium.en": "he looks up a second too late"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "Researchers have a word for this: technoference. Tiny interruptions, many times a day, when a phone cuts into time with a child.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "researchers have a word for this technoference tiny interruptions many times a day when a phone cuts into time with a child",
+   "medium.en": "researchers have a word for this technoference tiny interruptions many times a day when a phone cuts into time with a child"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4",
+  "text": "In one study of families with three-year-olds, parents whose phone use felt out of control reported more of these interruptions.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "in one study of families with three year olds parents whose phone use felt out of control reported more of these interruptions",
+   "medium.en": "in one study of families with three year olds parents whose phone use felt out of control reported more of these interruptions"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "And more interruptions were linked to more tantrums, more frustration, more acting out.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "and more interruptions were linked to more tantrums more frustration more acting out",
+   "medium.en": "and more interruptions were linked to more tantrums more frustration more acting out"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6",
+  "text": "It works in both directions. A hard day with a kid pushes a parent toward the phone. The phone makes the next hour harder.",
+  "dur": 6.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "it works in both directions a hard day with a kid pushes a parent toward the phone the phone makes the next hour harder",
+   "medium.en": "it works in both directions a hard day with a kid pushes a parent toward the phone the phone makes the next hour harder"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6b",
+  "text": "Nobody in this story is a bad parent. Dan loves his daughter. He's just never fully there.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "nobody in this story is a bad parent dan loves his daughter he's just never fully there",
+   "medium.en": "nobody in this story is a bad parent dan loves his daughter he's just never fully there"
+  },
+  "ok": true
+ },
+ {
+  "id": "c6c",
+  "text": "And kids notice the difference between a parent who is in the room and a parent who is present.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [
+   "and"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.02,
+  "heard": {
+   "large-v3": "and kids notice the difference between a parent who is in the room and a parent who is present",
+   "medium.en": "and kids notice the difference between a parent who is in the room and a parent who is present"
+  },
+  "ok": false
+ },
+ {
+  "id": "c7",
+  "text": "Daddy, will you walk me to school?",
+  "dur": 2.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 3.08,
+  "heard": {
+   "large-v3": "daddy will you walk me to school",
+   "medium.en": "daddy will you walk me to school"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "Next time, sweetie.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 1.29,
+  "heard": {
+   "large-v3": "next time sweetie",
+   "medium.en": "next time sweetie"
+  },
+  "ok": true
+ },
+ {
+  "id": "d0",
+  "text": "Here's what nobody notices in the middle of a life. The friends don't leave. They just fade.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "here's what nobody notices in the middle of a life the friends don't leave they just fade",
+   "medium.en": "here's what nobody notices in the middle of a life the friends don't leave they just fade"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "Over the last twenty years, the time Americans spend with other people has dropped from forty-five minutes a day to thirty-five.",
+  "dur": 6.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.16,
+  "tail_cut": false,
+  "wps": 3.38,
+  "heard": {
+   "large-v3": "over the last twenty years the time americans spend with other people has dropped from forty five minutes a day to thirty five",
+   "medium.en": "over the last twenty years the time americans spend with other people has dropped from forty five minutes a day to thirty five"
+  },
+  "ok": true
+ },
+ {
+  "id": "d2",
+  "text": "For fifteen to twenty-four-year-olds, it fell from an hour a day to thirty-five minutes.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.08,
+  "tail_cut": false,
+  "wps": 4.16,
+  "heard": {
+   "large-v3": "for fifteen to twenty four year olds it fell from an hour a day to thirty five minutes",
+   "medium.en": "for fifteen to twenty four year olds it fell from an hour a day to thirty five minutes"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "To be fair, the phone isn't the only reason. Longer work hours, empty town squares, homes so comfortable no one leaves them.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.92,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "to be fair the phone isn't the only reason longer work hours empty town squares homes so comfortable no one leaves them",
+   "medium.en": "to be fair the phone isn't the only reason longer work hours empty town squares home so comfortable no one leaves them"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4",
+  "text": "But every hour has to come from somewhere. And Dan's come from the same place every time.",
+  "dur": 4.93,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.45,
+  "heard": {
+   "large-v3": "but every hour has to come from somewhere and dan's come from the same place every time",
+   "medium.en": "but every hour has to come from somewhere and dan's come from the same place every time"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4b",
+  "text": "Dan's best friend from college stops texting in twenty forty-seven. Not after a fight. There just wasn't a next time.",
+  "dur": 8.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.78,
+  "tail_cut": false,
+  "wps": 2.52,
+  "heard": {
+   "large-v3": "dan's best friend from college stops texting in twenty forty seven not after a fight there just wasn't a next time",
+   "medium.en": "dan's best friend from college stops texting in twenty forty seven not after a fight there just wasn't a next time"
+  },
+  "ok": false
+ },
+ {
+  "id": "d4c",
+  "text": "Another friend invites him to a birthday in twenty fifty-three. He means to go. He watches the photos the next morning instead.",
+  "dur": 7.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.86,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "another friend invites him to a birthday in twenty fifty three he means to go he watches the photos the next morning instead",
+   "medium.en": "another friend invites him to a birthday in twenty fifty three he means to go he watches the photos the next morning instead"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "It's your mother's funeral, Dan. Get up.",
+  "dur": 2.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "it's your mother's funeral dan get up",
+   "medium.en": "it's your mother's funeral dan get up"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "I'm leaving for college tomorrow. You'll call, right?",
+  "dur": 3.53,
+  "both_missed": [
+   "you'll"
+  ],
+  "extra_both": [
+   "your"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 2.27,
+  "heard": {
+   "large-v3": "i'm leaving for college tomorrow your call right",
+   "medium.en": "i'm leaving for college tomorrow your call right"
+  },
+  "ok": false
+ },
+ {
+  "id": "d7",
+  "text": "He nods. Without looking up.",
+  "dur": 2.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "he nods without looking up",
+   "medium.en": "he nods without looking up"
+  },
+  "ok": true
+ },
+ {
+  "id": "d8",
+  "text": "And this is where most videos would stop and blame Dan. But there's a reason it's so hard to put down. Someone designed it that way.",
+  "dur": 7.13,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": true,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "and this is where most videos would stop and blame dan but there's a reason it's so hard to put down someone designed it that way",
+   "medium.en": "and this is where most videos would stop and blame dan but there's a reason it's so hard to put down someone designed it that way"
+  },
+  "ok": false
+ },
+ {
+  "id": "e0",
+  "text": "Halfway through Dan's life, it's fair to ask: whose fault is this? Dan's? Partly. But not only.",
+  "dur": 6.6,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 2.58,
+  "heard": {
+   "large-v3": "halfway through dan's life it's fair to ask whose fault is this dan's partly but not only",
+   "medium.en": "halfway through dan's life it's fair to ask whose fault is this dan's partly but not only"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "In two thousand and six, a young designer named Aza Raskin invented infinite scroll. No more bottom of the page.",
+  "dur": 6.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "in two thousand and six a young designer named aza raskin invented infinite scroll no more bottom of the page",
+   "medium.en": "in two thousand and six a young designer named aza raskin invented infinite scroll no more bottom of the page"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "He meant it to be helpful. Today, he says he regrets it.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "he meant it to be helpful today he says he regrets it",
+   "medium.en": "he meant it to be helpful today he says he regrets it"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "Because the bottom of the page was a tiny moment where you decided whether to keep going. Take away the bottom, and you take away the moment.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.08,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "because the bottom of the page was a tiny moment where you decided whether to keep going take away the bottom and you take away the moment",
+   "medium.en": "because the bottom of the page was a tiny moment where you decided whether to keep going take away the bottom and you take away the moment"
+  },
+  "ok": false
+ },
+ {
+  "id": "e3b",
+  "text": "Every app you scroll today is built on that idea. The feed never ends, so the decision to stop is always yours alone, at the worst possible moment.",
+  "dur": 8.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.28,
+  "heard": {
+   "large-v3": "every app you scroll today is built on that idea the feed never ends so the decision to stop is always yours alone at the worst possible moment",
+   "medium.en": "every app you scroll today is built on that idea the feed never ends so the decision to stop is always yours alone at the worst possible moment"
+  },
+  "ok": true
+ },
+ {
+  "id": "e4",
+  "text": "In March twenty twenty-six, a jury in Los Angeles did something no jury had done before.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "in march twenty twenty six a jury in los angeles did something no jury had done before",
+   "medium.en": "in march twenty twenty six a jury in los angeles did something no jury had done before"
+  },
+  "ok": true
+ },
+ {
+  "id": "e5",
+  "text": "It found Meta and YouTube negligent in how they designed their apps, in the case of a young woman who started on YouTube at six and Instagram at eleven.",
+  "dur": 8.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "it found meta and youtube negligent in how they designed their apps in the case of a young woman who started on youtube at six and instagram at eleven",
+   "medium.en": "it found meta and youtube negligent in how they designed their apps in the case of a young woman who started on youtube at six and instagram at eleven"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "The jury heard Meta's own internal words: \"If we wanna win big with teens, we must bring them in as tweens.\"",
+  "dur": 6.47,
+  "both_missed": [
+   "wanna"
+  ],
+  "extra_both": [
+   "to",
+   "want"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "the jury heard meta's own internal words if we want to win big with teens we must bring them in as tweens",
+   "medium.en": "the jury heard meta's own internal words if we want to win big with teens we must bring them in as tweens"
+  },
+  "ok": false
+ },
+ {
+  "id": "e6b",
+  "text": "The day before, a jury in New Mexico ordered Meta to pay three hundred and seventy-five million dollars for misleading people about how safe its apps were.",
+  "dur": 8.07,
+  "both_missed": [
+   "dollars"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.47,
+  "heard": {
+   "large-v3": "the day before a jury in new mexico ordered meta to pay three hundred and seventy five million for misleading people about how safe its apps were",
+   "medium.en": "the day before a jury in new mexico ordered meta to pay three hundred and seventy five million for misleading people about how safe its apps were"
+  },
+  "ok": false
+ },
+ {
+  "id": "e7",
+  "text": "As of the date this video was made, both companies are appealing.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "as of the date this video was made both companies are appealing",
+   "medium.en": "as of the date this video was made both companies are appealing"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8",
+  "text": "So the honest version is this. You're not weak. You're up against some of the best-funded engineering on Earth, and its job is to make \"one more\" feel free.",
+  "dur": 8.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.54,
+  "heard": {
+   "large-v3": "so the honest version is this you're not weak you're up against some of the best funded engineering on earth and its job is to make one more feel free",
+   "medium.en": "so the honest version is this you're not weak you're up against some of the best funded engineering on earth and its job is to make one more feel free"
+  },
+  "ok": true
+ },
+ {
+  "id": "f0",
+  "text": "Now, the other side. Because this channel doesn't do panic.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "now the other side because this channel doesn't do panic",
+   "medium.en": "now the other side because this channel doesn't do panic"
+  },
+  "ok": true
+ },
+ {
+  "id": "f1",
+  "text": "The biggest study of teenagers and screens, more than three hundred and fifty thousand of them, found the link to well-being is real, but small.",
+  "dur": 6.93,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "the biggest study of teenagers and screens more than three hundred and fifty zero of them found the link to well being is real but small",
+   "medium.en": "the biggest study of teenagers and screens more than three hundred and fifty zero of them found the link to wellbeing is real but small"
+  },
+  "ok": false
+ },
+ {
+  "id": "f10",
+  "text": "Why? They didn't watch more TV. They saw people. They went outside. They moved.",
+  "dur": 5.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.53,
+  "heard": {
+   "large-v3": "why they didn't watch more tv they saw people they went outside they moved",
+   "medium.en": "why they didn't watch more tv they saw people they went outside they moved"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11",
+  "text": "Two weeks. That's all it took to start getting the hours back.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "two weeks that's all it took to start getting the hours back",
+   "medium.en": "two weeks that's all it took to start getting the hours back"
+  },
+  "ok": true
+ },
+ {
+  "id": "f12",
+  "text": "Now imagine what a different habit does over fifty years. That's the timeline Dan never got to see.",
+  "dur": 5.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "now imagine what a different habit does over fifty years that's the timeline dan never got to see",
+   "medium.en": "now imagine what a different habit does over fifty years that's the timeline dan never got to see"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "Screen time explained at most zero point four percent of how teens were doing. About the same as eating potatoes.",
+  "dur": 6.93,
+  "both_missed": [
+   "point"
+  ],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "screen time explained at most zero four percent of how teens were doing about the same as eating potatoes",
+   "medium.en": "screen time explained at most zero four percent of how teens were doing about the same as eating potatoes"
+  },
+  "ok": false
+ },
+ {
+  "id": "f3",
+  "text": "So the phone isn't poison. It doesn't rot your brain overnight.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "so the phone isn't poison it doesn't rot your brain overnight",
+   "medium.en": "so the phone isn't poison it doesn't rot your brain overnight"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "The damage is quieter. It's what the hours replace. The walk. The call. The face across the table.",
+  "dur": 6.4,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "the damage is quieter it's what the hours replace the walk the call the face across the table",
+   "medium.en": "the damage is quieter it's what the hours replace the walk the call the face across the table"
+  },
+  "ok": true
+ },
+ {
+  "id": "f5",
+  "text": "And that's the good news. Because time is the one part you can take back.",
+  "dur": 4.33,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "and that's the good news because time is the one part you can take back",
+   "medium.en": "and that's the good news because time is the one part you can take back"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "In twenty twenty-five, researchers blocked mobile internet on four hundred and sixty-seven people's phones for two weeks. Calls and texts still worked.",
+  "dur": 9.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.61,
+  "heard": {
+   "large-v3": "in twenty twenty five researchers blocked mobile internet on four hundred and sixty seven people's phones for two weeks calls and texts still worked",
+   "medium.en": "in twenty twenty five researchers blocked mobile internet on four hundred and sixty seven people's phones for two weeks calls and texts still worked"
+  },
+  "ok": true
+ },
+ {
+  "id": "f7",
+  "text": "Their phone time dropped from over five hours a day to about two and a half.",
+  "dur": 4.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "their phone time dropped from over five hours a day to about two and a half",
+   "medium.en": "their phone time dropped from over five hours a day to about two and a half"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "And ninety-one percent got better at something: their mood, their mental health, or their focus.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "and ninety one percent got better at something their mood their mental health or their focus",
+   "medium.en": "and ninety one percent got better at something their mood their mental health or their focus"
+  },
+  "ok": true
+ },
+ {
+  "id": "f9",
+  "text": "On the focus test, the change was like being ten years younger.",
+  "dur": 3.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "on the focus test the change was like being ten years younger",
+   "medium.en": "on the focus test the change was like being ten years younger"
+  },
+  "ok": true
+ },
+ {
+  "id": "g0",
+  "text": "Back to Dan.",
+  "dur": 0.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.75,
+  "heard": {
+   "large-v3": "back to dan",
+   "medium.en": "back to dan"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "You were invited, Dad.",
+  "dur": 1.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "you were invited dad",
+   "medium.en": "you were invited dad"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "January twenty seventy-nine. A hospital room. Maya's hair is white now.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "january twenty seventy nine a hospital room maya's hair is white now",
+   "medium.en": "january twenty seventy nine a hospital room maya's hair is white now"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "I used to wait for you to look up.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [
+   "and",
+   "reek"
+  ],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.9,
+  "heard": {
+   "large-v3": "i used to wait for you to look up and reek",
+   "medium.en": "i used to wait for you to look up and reek i used to wait for you to look up and reek i used to wait for you to look up and reek"
+  },
+  "ok": false
+ },
+ {
+  "id": "g3b",
+  "text": "She isn't angry. That's what makes it hurt. She stopped being angry years ago.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "she isn't angry that's what makes it hurt she stopped being angry years ago",
+   "medium.en": "she isn't angry that's what makes it hurt she stopped being angry years ago"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "February twenty eighty-two. Dan is eighty. The house is quiet. The sofa is the same.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "february twenty eighty two dan is eighty the house is quiet the sofa is the same",
+   "medium.en": "february twenty eighty two dan is eighty the house is quiet the sofa is the same"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "The screen says: You've reached the end of your feed.",
+  "dur": 3.0,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "the screen says you've reached the end of your feed",
+   "medium.en": "the screen says you've reached the end of your feed"
+  },
+  "ok": true
+ },
+ {
+  "id": "g6",
+  "text": "Eight years. Not taken in one day. Taken one minute at a time.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "eight years not taken in one day taken one minute at a time",
+   "medium.en": "eight years not taken in one day taken one minute at a time"
+  },
+  "ok": true
+ },
+ {
+  "id": "h0",
+  "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "november twenty twenty six dan is twenty four maya is standing in the doorway with her keys",
+   "medium.en": "movember twenty twenty six dan is twenty four maya is standing in the doorway with her keys"
+  },
+  "ok": true
+ },
+ {
+  "id": "h1",
+  "text": "We're going to be late.",
+  "dur": 2.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "we're going to be late",
+   "medium.en": "we're going to be late"
+  },
+  "ok": true
+ },
+ {
+  "id": "h2",
+  "text": "This time, Dan puts the phone face down.",
+  "dur": 2.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 2.93,
+  "heard": {
+   "large-v3": "this time dan puts the phone face down",
+   "medium.en": "this time dan puts the phone face down"
+  },
+  "ok": true
+ },
+ {
+  "id": "h3",
+  "text": "Coming.",
+  "dur": 7.8,
+  "both_missed": [],
+  "extra_both": [
+   "coming",
+   "i",
+   "scythe"
+  ],
+  "low_both": [
+   "coming"
+  ],
+  "closed": true,
+  "pause_max": 2.36,
+  "tail_cut": false,
+  "wps": 0.13,
+  "heard": {
+   "large-v3": "coming scythe coming i've i",
+   "medium.en": "coming scythe coming i 'vai"
+  },
+  "ok": false
+ },
+ {
+  "id": "h4",
+  "text": "You don't have to throw your phone away. You just have to notice the minute. Because the whole timeline is made of them.",
+  "dur": 6.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 1.04,
+  "tail_cut": false,
+  "wps": 3.67,
+  "heard": {
+   "large-v3": "you don't have to throw your phone away you just have to notice the minute because the whole timeline is made of them",
+   "medium.en": "you don't have to throw your phone away you just have to notice the minute because the whole timeline is made of them"
+  },
+  "ok": false
+ },
+ {
+  "id": "h5",
+  "text": "If this hit a little close, watch our video on why Gen Z isn't having kids next. It's on screen now. And subscribe, we explain the real why behind what your generation gets blamed for.",
+  "dur": 10.27,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "if this hit a little close watch our video on why gen z isn't having kids next it's on screen now and subscribe we explain the real why behind what your generation gets blamed for",
+   "medium.en": "if this hit a little close watch our video on why gen z isn't having kids next it's on screen now and subscribe we explain the real why behind what your generation gets blamed for"
+  },
+  "ok": true
+ }
+]
