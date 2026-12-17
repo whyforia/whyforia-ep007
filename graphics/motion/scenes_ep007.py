@@ -435,6 +435,42 @@ def a5b(ctx, t, d):
     big(ctx, t, "8 YEARS", 960, 1020, 120, YEL, at=1.6)
 
 
+@shot("a5b")
+def n_a5b(ctx, t, d):
+    # not in one go, in minutes: four tiny moments with the phone, popping in one by one
+    grad(ctx, hexc("49D7FF"), hexc("4D7CFE"))
+    tiles = (("WAITING ROOM", MINT), ("BED", hexc("7B3FF2")), ("RED LIGHT", CORAL), ("DINNER", GOLD))
+    for k, (nm, c) in enumerate(tiles):
+        x = 300 + k * 440
+        s_ = pop(t, 0.2 + 0.45 * k, 0.35)
+        if s_ <= 0.01:
+            continue
+        ctx.save()
+        ctx.translate(x, 560)
+        ctx.scale(s_, s_)
+        card(ctx, 0, 0, 380, 460, c, rot=0.02 * (-1) ** k)
+        phone(ctx, 0, -30, 0.42, 0.08 * (-1) ** k, screen=SCREEN)
+        clock(ctx, t, 120, -170, 40, 3 * k + 1, (t * 30 + k * 11) % 60)
+        label(ctx, nm, 0, 190, 56, WHITE, face="Bebas Neue", bold=False)
+        ctx.restore()
+    big(ctx, t, "ONE MINUTE AT A TIME", 960, 170, 110, WHITE, at=0.1)
+
+
+@shot("a5b", 1)
+def n_a5b1(ctx, t, d):
+    # at red lights and at dinner: Dan at a table, the plate going cold, steam fading
+    grad(ctx, hexc("FFE9C7"), hexc("FFB23F"))
+    seat_chair(ctx, DAN, 780, 920)
+    fig(DAN, ctx, t, 780, 920, 1.0, 1, "phone", prop="phone", seat=True, look=(0.6, 0.6), mouth="flat",
+        glow=SCREEN)
+    table(ctx, 1120, 770, 560)
+    ellipse(ctx, 1180, 742, 110, 26)
+    fillstroke(ctx, WHITE, 6)
+    if t < 2.5:
+        steam(ctx, t, 1180, 710, 1.0 - 0.3 * t)
+    datestamp(ctx, t, "2027")
+
+
 @shot("a6")
 def a6(ctx, t, d):
     # the whole timeline: a long road of years, Dan's sofa at every stop
@@ -614,6 +650,42 @@ def b6(ctx, t, d):
         else:
             text(ctx, "Z", x + 30, 700 - 10 * math.sin(t * 2 + k), WHITE, face="Bebas Neue", size=40)
     big(ctx, t, "6 IN 10", 960, 380, 200, YEL, at=0.4)
+
+
+@shot("b6b")
+def n_b6b(ctx, t, d):
+    # sleep is where everything else starts: a battery draining in a tired head
+    grad(ctx, hexc("2E2A5C"), hexc("4D7CFE"))
+    g = 1 - 0.8 * ease_out(clamp((t - 0.3) / 2.2))
+    rrect(ctx, 660, 330, 600, 300, 40)
+    fillstroke(ctx, WHITE, 9)
+    rrect(ctx, 1260, 420, 50, 120, 12)
+    fillstroke(ctx, WHITE, 7)
+    col = MINT if g > 0.5 else (GOLD if g > 0.3 else CORAL)
+    rrect(ctx, 690, 360, 540 * g, 240, 24)
+    rgba(ctx, col)
+    ctx.fill()
+    big(ctx, t, f"{int(g * 100)}%", 960, 500, 130, WHITE, at=0.0)
+    label(ctx, "SLEEP FIRST. EVERYTHING ELSE AFTER.", 960, 820, 64, WHITE, face="Bebas Neue", bold=False,
+          a=k_(t, 0.8))
+
+
+@shot("b6b", 1)
+def n_b6b1(ctx, t, d):
+    # a tired brain reaches for the easiest thing: Dan at breakfast, a book and a phone, the hand goes to the phone
+    grad(ctx, hexc("BDE6FF"), hexc("8FC3F0"))
+    seat_chair(ctx, DAN, 800, 920)
+    reach = clamp((t - 0.6) / 1.0)
+    fig(DAN, ctx, t, 800, 920, 1.0, 1, "phone" if reach >= 1 else "idle",
+        prop="phone" if reach >= 1 else None, seat=True, look=(0.6, 0.5), mouth="sad", brow="sad",
+        glow=SCREEN if reach >= 1 else None)
+    table(ctx, 1140, 770, 600)
+    rrect(ctx, 1200, 700, 180, 50, 8)
+    fillstroke(ctx, CORAL, 6)
+    label(ctx, "BOOK", 1290, 738, 34, WHITE, face="Bebas Neue", bold=False, shadow=False)
+    if reach < 1:
+        phone(ctx, 1000, 735, 0.22, -1.5, screen=SCREEN)
+    datestamp(ctx, t, "2029")
 
 
 @shot("b7")
@@ -1111,6 +1183,22 @@ def d4c1(ctx, t, d):
     datestamp(ctx, t, "2053")
 
 
+@shot("d4d")
+def n_d4d(ctx, t, d):
+    # nobody stops being his friend, they just stop expecting him: a group chat where his name greys out
+    grad(ctx, hexc("3DDC97"), hexc("2A9D8F"))
+    phone(ctx, 960, 560, 1.15, 0.0, screen=hexc("F4F1FF"))
+    with screen_clip(ctx, 960, 560, 1.15, 0.0):
+        for k, (nm, c) in enumerate((("SAM", CORAL), ("LEO", SKYB), ("DAN", GOLD), ("ANA", PINK))):
+            y = -230 + k * 130
+            fade = 1 - 0.75 * clamp((t - 0.8) / 1.2) if nm == "DAN" else 1.0
+            circle(ctx, -110, y, 40)
+            fillstroke(ctx, mix(c, GREY, 1 - fade), 4)
+            text(ctx, nm, -50, y + 14, mix(INK, GREY, 1 - fade), face="Bebas Neue", size=48, bold=False)
+        text(ctx, "4 MEMBERS", 0, -320, GREY, align="center", face="Bebas Neue", size=36, bold=False)
+    big(ctx, t, "STILL IN THE CHAT", 960, 120, 90, WHITE, at=0.3)
+
+
 @shot("d5")
 def d5(ctx, t, d):
     # "It's your mother's funeral, Dan. Get up." — Maya in black by the door, rain at the window
@@ -1142,6 +1230,25 @@ def d7(ctx, t, d):
     ctx.translate(0, 18 * math.sin(t * 5) * clamp(1 - t))
     fig(DAN45, ctx, t, 960, 1650, 2.3, 1, "phone", prop="phone", look=(0.3, 0.8), mouth="flat", glow=SCREEN)
     ctx.restore()
+
+
+@shot("d7b")
+def n_d7b(ctx, t, d):
+    # the front door closes behind her, he doesn't hear it: hallway, door swinging shut, Dan's glow on the wall
+    era = era_of(2051)
+    wallpaper(ctx, era, kind=1)
+    rrect(ctx, -50, FY, W + 100, 300, 0)
+    fillstroke(ctx, era["floor"], 6)
+    door(ctx, 1300, FY, 260, 580, hexc("C9965F"), open_k=max(0.0, 0.6 - 0.6 * clamp((t - 0.3) / 1.0)),
+         light=hexc("FFF1C2"))
+    glowc(ctx, 420, 600, 360, SCREEN, 0.35 + 0.1 * math.sin(t * 3))
+    x = 380
+    sofa_for(ctx, DAN45, 200, FY, 520, era["sofa"])
+    fig(DAN45, ctx, t, x, FY, 1.0, 1, "phone", prop="phone", seat=True, look=(0.6, 0.6), mouth="flat",
+        glow=SCREEN)
+    if t > 1.3:
+        label(ctx, "CLICK.", 1300, 220, 80, WHITE, face="Bebas Neue", bold=False, a=k_(t, 1.3))
+    datestamp(ctx, t, "JUNE 2051")
 
 
 @shot("d8")
@@ -1493,6 +1600,40 @@ def e8b(ctx, t, d):
 
 
 # ======================================================================== 5  the part nobody tells you
+@shot("e8b")
+def n_e8b(ctx, t, d):
+    # knowing that doesn't fix anything: a big question mark over "WHAT'S WRONG WITH ME?" crossed out
+    grad(ctx, hexc("FF5A5F"), hexc("FF8FA3"))
+    card(ctx, 960, 270, 1200, 220, WHITE, rot=-0.02)
+    label(ctx, "WHAT'S WRONG WITH ME?", 960, 300, 96, INK, face="Bebas Neue", bold=False, shadow=False)
+    g = ease_out(clamp((t - 1.2) / 0.6))
+    if g > 0:
+        line(ctx, [(420, 270), (420 + 1080 * g, 270)], 14, CORAL)
+    fig(DAN, ctx, t, 960, 1060, 0.8, 1, "idle", look=(0, -1), mouth="oh", brow="sad")
+
+
+@shot("e8b", 1)
+def n_e8b1(ctx, t, d):
+    # the new question: "WHAT WAS THIS BUILT TO DO?" over a blueprint of a phone
+    grad(ctx, hexc("1E5AA8"), hexc("2E7BD0"))
+    for k in range(18):
+        line(ctx, [(k * 110, 0), (k * 110, H)], 2, WHITE, 0.15)
+        line(ctx, [(0, k * 64), (W, k * 64)], 2, WHITE, 0.15)
+    ctx.save()
+    rrect(ctx, 760, 300, 400, 700, 50)
+    ctx.set_dash([24, 16])
+    ctx.set_line_width(7)
+    rgba(ctx, WHITE)
+    ctx.stroke()
+    ctx.restore()
+    for k in range(4):
+        yy = 420 + k * 140 - (t * 60) % 140
+        if 330 < yy < 960:
+            rrect(ctx, 800, yy, 320, 100, 14)
+            fillstroke(ctx, SKYB, 4, 0.7)
+    big(ctx, t, "WHAT WAS THIS BUILT TO DO?", 960, 180, 100, YEL, at=0.2)
+
+
 @shot("f0")
 def f0(ctx, t, d):
     chap(ctx, t, d, 5, "THE OTHER SIDE", PINK)
@@ -1814,6 +1955,16 @@ def g4b(ctx, t, d):
         alpha=0.5 * a)
 
 
+@shot("g4b")
+def n_g4b(ctx, t, d):
+    # he picks up the phone out of habit, nothing new: close-up, an empty feed, "YOU'RE ALL CAUGHT UP"
+    grad(ctx, hexc("6F6A78"), hexc("4A4656"))
+    lift = ease_out(clamp(t / 1.0))
+    bigphone(ctx, t, 960, 1000 - 440 * lift, 1.25, -0.05 * (1 - lift), era=2079,
+             lines_=(("NOTHING NEW", 64, hexc("9FB4C8"), -20), ("YOU'RE ALL CAUGHT UP", 34, GREY, 40)))
+    label(ctx, "OUT OF HABIT", 960, 140, 90, WHITE, face="Bebas Neue", bold=False, a=k_(t, 0.8))
+
+
 @shot("g5")
 def g5(ctx, t, d):
     # the screen: "You've reached the end of your feed."
@@ -1914,6 +2065,30 @@ def h4b(ctx, t, d):
         y = 460 + (k // 20) * 140
         clock(ctx, t, x, y, 34, k % 12, (k * 7) % 60)
     big(ctx, t, "MADE OF MINUTES", 960, 240, 120, WHITE, at=0.2)
+
+
+@shot("h4b")
+def n_h4b(ctx, t, d):
+    # tonight, try one small thing: two people talking at a table, a phone turned face down between them
+    grad(ctx, hexc("FFE9C7"), hexc("FFC56B"))
+    seat_chair(ctx, FRIEND2, 660, 920)
+    seat_chair(ctx, FRIEND, 1260, 920, facing=-1)
+    fig(FRIEND2, ctx, t, 660, 920, 1.0, 1, "talk", seat=True, look=(1, 0), mouth="talk")
+    fig(FRIEND, ctx, t, 1260, 920, 1.0, -1, "idle", seat=True, look=(-1, 0), mouth="smile")
+    table(ctx, 960, 770, 520)
+    flip = clamp((t - 0.8) / 0.5)
+    rrect(ctx, 900, 724 - 30 * math.sin(flip * math.pi), 120, 22, 8)
+    fillstroke(ctx, SCREEN if flip < 0.5 else INK, 5)
+    big(ctx, t, "FACE DOWN.", 960, 210, 130, WHITE, at=1.0)
+
+
+@shot("h4b", 1)
+def n_h4b1(ctx, t, d):
+    # just once: a single tally mark, big, being drawn
+    grad(ctx, hexc("3DDC97"), hexc("49D7FF"))
+    g = ease_out(clamp((t - 0.2) / 0.8))
+    line(ctx, [(960, 220), (960, 220 + 440 * g)], 40, WHITE)
+    big(ctx, t, "JUST ONCE.", 960, 900, 140, YEL, at=0.8)
 
 
 @shot("h5")
