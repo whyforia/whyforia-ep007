@@ -24,9 +24,20 @@ from scenes_ep005 import (big, SEATS, register_seat, seat_h, sofa_for, seat_chai
 SHOTS = {}
 
 
+_STAMPS = []
+
+
 def shot(lid, part=0):
+    """Register a shot. Chapter stamps asked for with chap() are drawn last, over the finished picture."""
     def deco(fn):
-        SHOTS[(lid, part)] = fn
+        def run(ctx, t, d):
+            del _STAMPS[:]
+            fn(ctx, t, d)
+            for args in _STAMPS:
+                chapter(ctx, *args)
+            del _STAMPS[:]
+        run.__name__ = fn.__name__
+        SHOTS[(lid, part)] = run
         return fn
     return deco
 
@@ -86,6 +97,8 @@ def datestamp(ctx, t, s, at=0.1):
     ctx.identity_matrix()
     from kit02 import SCREEN_SCALE
     ctx.scale(SCREEN_SCALE[0], SCREEN_SCALE[0])
+    if _STAMPS:                          # a chapter stamp owns the left corner: the date goes top-right
+        ctx.translate(W - 120 - (40 + 38 * len(s)), 0)
     rrect(ctx, 60, 54, 40 + 38 * len(s), 92, 16)
     fillstroke(ctx, PAPER, 6)
     text(ctx, s[:n], 84, 118, INK, face="Space Mono", size=54, bold=True)
@@ -271,7 +284,7 @@ def feed(ctx, t, x, y, s, rot=0.0, speed=180, seed=3, cols=(CORAL, SKYB, GOLD, M
 
 
 def chap(ctx, t, d, n, s, col=CORAL):
-    chapter(ctx, t, d, n, s, col)
+    _STAMPS.append((t, d, n, s, col))
 
 
 # ======================================================================== 0  cold open — November 2026
@@ -813,9 +826,17 @@ def c0(ctx, t, d):
 def c0b(ctx, t, d):
     # close on the little hands gripping the sofa edge
     grad(ctx, hexc("5FA39D"), hexc("4F8F8A"))
-    rrect(ctx, 200, 560, 1520, 300, 50)
+    st = ease_in_out(clamp(t / 2.5))
+    baby(ctx, t, 960, 900, 2.6, stand=st, mouth=1)
+    rrect(ctx, 200, 700, 1520, 520, 50)
     fillstroke(ctx, CORAL, 9)
-    baby(ctx, t, 960, 1120, 2.6, stand=clamp(t / 2.5), mouth=1)
+    sy = 900 + (-70 - 60 * st + 30) * 2.6          # shoulders, behind the cushion
+    for side in (-1, 1):
+        hx = 960 + side * 150
+        line(ctx, [(960 + side * 70, sy), (hx, 712)], 30, INK)
+        line(ctx, [(960 + side * 70, sy), (hx, 712)], 20, hexc("F3D2B4"))
+        circle(ctx, hx, 706, 26)
+        fillstroke(ctx, hexc("F3D2B4"), 6)
 
 
 @shot("c1")
@@ -1638,12 +1659,16 @@ def n_e8b1(ctx, t, d):
 def f0(ctx, t, d):
     chap(ctx, t, d, 5, "THE OTHER SIDE", PINK)
     grad(ctx, hexc("49D7FF"), hexc("7B3FF2"))
+    ph = ease_in_out(clamp((t - 0.6) / 1.0))
+    sx = max(0.02, abs(math.cos(math.pi * ph)))
+    back = ph > 0.5
     ctx.save()
     ctx.translate(960, 540)
-    ctx.rotate(math.pi * ease_in_out(clamp((t - 0.6) / 1.0)))
+    ctx.scale(sx, 1.0)
     rrect(ctx, -300, -200, 600, 400, 40)
-    fillstroke(ctx, PAPER, 9)
-    label(ctx, "PANIC!", 0, 40, 130, CORAL, face="Bebas Neue", bold=False, shadow=False)
+    fillstroke(ctx, MINT if back else PAPER, 9)
+    label(ctx, "DATA." if back else "PANIC!", 0, 40, 130, INK if back else CORAL, face="Bebas Neue", bold=False,
+          shadow=False)
     ctx.restore()
     big(ctx, t, "NO PANIC.", 960, 980, 120, WHITE, at=1.4)
 
