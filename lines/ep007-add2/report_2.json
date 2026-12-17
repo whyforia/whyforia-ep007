@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d4d",
+    "text": "Nobody stops being his friend. They just stop expecting him.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "Nobody stops being his friend. They just stop expecting him.",
+        "gen_s": 3.3
+      }
+    ]
+  }
+]
