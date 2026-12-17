@@ -1,0 +1,17 @@
+[
+  {
+    "id": "d7b",
+    "text": "The front door closes behind her. He doesn't hear it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "The front door closes behind her. He doesn't hear it.",
+        "gen_s": 3.7
+      }
+    ]
+  }
+]
