@@ -1,0 +1,17 @@
+[
+  {
+    "id": "b6b",
+    "text": "And sleep is where everything else starts. A tired brain reaches for the easiest thing in the room. For Dan, that's always the phone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 7.73,
+        "words_heard": 1.0,
+        "heard": "And sleep is where everything else starts.  A tired brain reaches for the easiest thing in the room.  For Dan, that's always the phone.",
+        "gen_s": 6.3
+      }
+    ]
+  }
+]
