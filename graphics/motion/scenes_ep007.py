@@ -640,7 +640,7 @@ def b3b(ctx, t, d):
     with cam(ctx, t, d, 1.0, 1.04, (960, 540), (980, 540)):
         x = living(ctx, t, 2027, night=True, pics=("friends",))
         dan_on_sofa(ctx, t, DAN, x, mouth="sad", look=(0.6, 0.6), brow="sad")
-    thought(ctx, t, 1440, 200, 420, 140, "...BORED", a=k_(t, 0.5), size=50)
+    thought(ctx, t, 1120, 170, 420, 140, "...BORED", a=k_(t, 0.5), size=50)
     datestamp(ctx, t, "MARCH 2027")
 
 
@@ -712,8 +712,8 @@ def n_b6b(ctx, t, d):
     rrect(ctx, 690, 360, 540 * g, 240, 24)
     rgba(ctx, col)
     ctx.fill()
-    big(ctx, t, f"{int(g * 100)}%", 960, 500, 130, WHITE, at=0.0)
-    label(ctx, "SLEEP FIRST. EVERYTHING ELSE AFTER.", 960, 820, 64, WHITE, face="Bebas Neue", bold=False,
+    big(ctx, t, f"{int(g * 100)}%", 960, 820, 130, WHITE, at=0.0)
+    label(ctx, "SLEEP FIRST. EVERYTHING ELSE AFTER.", 960, 960, 64, WHITE, face="Bebas Neue", bold=False,
           a=k_(t, 0.8))
 
 
