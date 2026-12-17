@@ -1,0 +1,184 @@
+[
+  {
+    "id": "a3",
+    "text": "Here's the thing about that minute. It never ends.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "Here's the thing about that minute, it never ends.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "b1",
+    "text": "In the US, four in ten adults under thirty say they're on their phone almost constantly.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.812,
+        "heard": "In the US, 4 in 10 adults under 30 say they're on their phone almost constantly.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.812,
+        "heard": "In the US, 4 in 10 adults under 30 say they're on their phone almost constantly.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 5.4,
+        "words_heard": 0.812,
+        "heard": "In the US, 4 in 10 adults under 30 say they're on their phone almost constantly.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "b7b",
+    "text": "Everyone's dancing, Dan. Put it away for one song.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.67,
+        "words_heard": 1.0,
+        "heard": "Everyone's dancing, Dan. Put it away for one song.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "text": "In one study of families with three-year-olds, parents whose phone use felt out of control reported more of these interruptions.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.8,
+        "words_heard": 1.0,
+        "heard": "In one study of families with three-year-olds, parents whose phone use felt out of control  reported more of these interruptions.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d1",
+    "text": "Over the last twenty years, the time Americans spend with other people has dropped from forty-five minutes a day to thirty-five.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.783,
+        "heard": "Over the last 20 years, the time Americans spend with other people has dropped from 45 minutes a day to 35.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 6.87,
+        "words_heard": 0.783,
+        "heard": "Over the last 20 years, the time Americans spend with other people has dropped from 45 minutes a day to 35.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 7.07,
+        "words_heard": 0.783,
+        "heard": "Over the last 20 years, the time Americans spend with other people has dropped from 45 minutes a day to 35.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d7",
+    "text": "He nods. Without looking up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.2,
+        "words_heard": 1.0,
+        "heard": "He nods, without looking up.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "e5",
+    "text": "It found Meta and YouTube negligent in how they designed their apps, in the case of a young woman who started on YouTube at six and Instagram at eleven.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 8.87,
+        "words_heard": 0.931,
+        "heard": "It found Meta and YouTube negligent in how they designed their apps, in the case of a  young woman who started on YouTube at 6, and Instagram at 11.",
+        "gen_s": 5.9
+      }
+    ]
+  },
+  {
+    "id": "f3",
+    "text": "So the phone isn't poison. It doesn't rot your brain overnight.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 1.0,
+        "heard": "So the phone isn't poison. It doesn't rot your brain overnight.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "f11",
+    "text": "Two weeks. That's all it took to start getting the hours back.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Two weeks. That's all it took to start getting the hours back.",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "The screen says: You've reached the end of your feed.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "The screen says, you've reached the end of your feed.",
+        "gen_s": 3.2
+      }
+    ]
+  }
+]
