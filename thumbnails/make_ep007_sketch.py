@@ -22,7 +22,7 @@ RED = hexc("FF2E4D")
 SCREEN = hexc("9FE8FF")
 OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="old", wrinkles=True, glasses=True,
                body=hexc("6C7A89"), hood=False)
-YEARS = "16 YEARS"   # placeholder: ~7 h/day x 56 years, to be checked in the fact sheet
+YEARS = "8 YEARS"   # 3.6 h/day in phone apps (Sensor Tower, State of Mobile 2026) x 56 years (24->80) = 8.4 years; to confirm at the source
 
 
 def big_phone(c, x, y, w, h, rot=0.0, lines=None):
@@ -41,8 +41,8 @@ def scene_screen_time(c):
     rays(c, 1350, 520, WHITE, 0.14)
     big_phone(c, 1420, 660, 480, 760, rot=0.06, lines=[
         ("SCREEN TIME", 64, hexc("9AA4B8"), -220),
-        ("DAILY AVERAGE  7H", 42, hexc("9AA4B8"), -150),
-        ("16", 300, WHITE, 120),
+        ("DAILY AVERAGE  3H 36M", 42, hexc("9AA4B8"), -150),
+        ("8", 300, WHITE, 120),
         ("YEARS", 110, RED, 240),
     ])
     big(c, OLD_DAN, 470, 2560, 3.4, facing=1, action="phone", prop="phone", look=(0.9, 0.4), mouth="open",
