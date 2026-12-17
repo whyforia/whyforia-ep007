@@ -1,0 +1,215 @@
+[
+  {
+    "id": "a2",
+    "text": "Dan lifts one finger. One more minute.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "Dan lifts one finger. One more minute.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b0",
+    "text": "Dan is not unusual. That's the point.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "Dan is not unusual. That's the point.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "So Dan's twenties go like this: late nights, tired mornings, and a feed that's always one swipe longer than he planned.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.67,
+        "words_heard": 0.952,
+        "heard": "So Dan's 20s go like this.  Late nights, tired mornings, and a feed that's always one swipe longer than he planned.",
+        "gen_s": 7.0
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "text": "Researchers have a word for this: technoference. Tiny interruptions, many times a day, when a phone cuts into time with a child.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.67,
+        "words_heard": 0.955,
+        "heard": "Researchers have a word for this, technopharynx, tiny interruptions, many times a day, when  a phone cuts into time with a child.",
+        "gen_s": 6.3
+      }
+    ]
+  },
+  {
+    "id": "d0",
+    "text": "Here's what nobody notices in the middle of a life. The friends don't leave. They just fade.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Here's what nobody notices in the middle of a life.  The friends don't leave, they just fade.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "I'm leaving for college tomorrow. You'll call, right?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "I'm leaving for college tomorrow. You'll call, right?",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "e4",
+    "text": "In March twenty twenty-six, a jury in Los Angeles did something no jury had done before.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.824,
+        "heard": "In March 2026, a jury in Los Angeles did something no jury had done before.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.824,
+        "heard": "In March 2026, a jury in Los Angeles did something no jury had done before.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.824,
+        "heard": "In March 2026, a jury in Los Angeles did something no jury had done before.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "Screen time explained at most zero point four percent of how teens were doing. About the same as eating potatoes.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 7.0,
+        "words_heard": 0.8,
+        "heard": "Screen time explained at most 0.4% of how teens were doing, about the same as eating potatoes.",
+        "gen_s": 5.9
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 7.53,
+        "words_heard": 0.8,
+        "heard": "Screen time explained at most 0.4% of how teens were doing.  About the same as eating potatoes.",
+        "gen_s": 6.3
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.8,
+        "heard": "Screen time explained at most 0.4% of how teens were doing.  About the same as eating potatoes.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "Why? They didn't watch more TV. They saw people. They went outside. They moved.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 5.53,
+        "words_heard": 1.0,
+        "heard": "Why?  They didn't watch more TV.  They saw people.  They went outside.  They moved.",
+        "gen_s": 5.0
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "February twenty eighty-two. Dan is eighty. The house is quiet. The sofa is the same.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.75,
+        "heard": "February 2082. Dan is 80. The house is quiet. The sofa is the same.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.27,
+        "words_heard": 0.75,
+        "heard": "February 2082, Dan is 80. The house is quiet. The sofa is the same.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.8,
+        "words_heard": 0.75,
+        "heard": "February 2082. Dan is 80. The house is quiet. The sofa is the same.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "text": "If this hit a little close, watch our video on why Gen Z isn't having kids next. It's on screen now. And subscribe, we explain the real why behind what your generation gets blamed for.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 11.27,
+        "words_heard": 1.0,
+        "heard": "If this hit a little close, watch our video on why Gen Z isn't having kids next.  It's on screen now.  And subscribe, we explain the real why behind what your generation gets blamed for.",
+        "gen_s": 8.5
+      }
+    ]
+  }
+]
