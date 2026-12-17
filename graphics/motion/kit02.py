@@ -511,6 +511,14 @@ class Char:
             ctx.curve_to(hx + 24, hy - 34, hx - 20, hy - 30, hx - 46, hy - 4)
         elif st == "bald":
             return
+        elif st == "old":
+            # old man (ep007): bald crown, fluffy white tufts over the ears, a thin wisp on top
+            for sx in (-1, 1):
+                ctx.new_path()
+                for k, (dx, dy, r) in enumerate(((46, -6, 10), (49, 8, 9), (43, -18, 8))):
+                    circle(ctx, hx + sx * dx, hy + dy, r)
+                    fillstroke(ctx, col, 5, alpha)
+            return
         else:  # short
             ctx.arc(hx, hy, 48, math.pi * 1.05, math.pi * 1.95)
             ctx.curve_to(hx + 30, hy - 30, hx - 30, hy - 36, hx - 46, hy - 14)

@@ -20,7 +20,7 @@ OUT = os.path.join(os.path.dirname(__file__), "sketch")
 os.makedirs(OUT, exist_ok=True)
 RED = hexc("FF2E4D")
 SCREEN = hexc("9FE8FF")
-OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("EDEDED"), wrinkles=True, glasses=True,
+OLD_DAN = Char("dan", seed=1, skin=hexc("F1C9A5"), hair=hexc("F2F2F2"), hair_style="old", wrinkles=True, glasses=True,
                body=hexc("6C7A89"), hood=False)
 YEARS = "16 YEARS"   # placeholder: ~7 h/day x 56 years, to be checked in the fact sheet
 
