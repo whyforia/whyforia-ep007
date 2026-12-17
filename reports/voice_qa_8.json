@@ -1,0 +1,121 @@
+[
+ {
+  "id": "a5b",
+  "text": "Not in one go. In minutes. In waiting rooms, in bed, at red lights, at dinner.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.16,
+  "heard": {
+   "large-v3": "not in one go in minutes in waiting rooms in bed at red lights at dinner",
+   "medium.en": "not in one go in minutes in waiting rooms in bed at red lights at dinner"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6b",
+  "text": "And sleep is where everything else starts. A tired brain reaches for the easiest thing in the room. For Dan, that's always the phone.",
+  "dur": 7.73,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "and sleep is where everything else starts a tired brain reaches for the easiest thing in the room for dan that's always the phone",
+   "medium.en": "and sleep is where everything else starts a tired brain reaches for the easiest thing in the room for dan that's always the phone"
+  },
+  "ok": true
+ },
+ {
+  "id": "d4d",
+  "text": "Nobody stops being his friend. They just stop expecting him.",
+  "dur": 3.67,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.72,
+  "heard": {
+   "large-v3": "nobody stops being his friend they just stop expecting him",
+   "medium.en": "nobody stops being his friend they just stop expecting him"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7b",
+  "text": "The front door closes behind her. He doesn't hear it.",
+  "dur": 3.53,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "the front door closes behind her he doesn't hear it",
+   "medium.en": "the front door closes behind her he doesn't hear it"
+  },
+  "ok": true
+ },
+ {
+  "id": "e8b",
+  "text": "Knowing that doesn't fix anything. But it changes the question. Not \"what's wrong with me?\" but \"what was this built to do?\"",
+  "dur": 6.87,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "knowing that doesn't fix anything but it changes the question not what's wrong with me but what was this built to do",
+   "medium.en": "knowing that doesn't fix anything but it changes the question not what's wrong with me but what was this built to do"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4b",
+  "text": "He picks up the phone out of habit. Nothing new. There hasn't been for a while.",
+  "dur": 4.8,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "he picks up the phone out of habit nothing new there hasn't been for a while",
+   "medium.en": "he picks up the phone out of habit nothing new there hasn't been for a while"
+  },
+  "ok": true
+ },
+ {
+  "id": "h4b",
+  "text": "Tonight, try one small thing. When someone talks to you, turn the phone face down. Just once.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "low_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "tonight try one small thing when someone talks to you turn the phone face down just once",
+   "medium.en": "tonight try one small thing when someone talks to you turn the phone face down just once"
+  },
+  "ok": true
+ }
+]
