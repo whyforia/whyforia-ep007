@@ -1,0 +1,184 @@
+[
+  {
+    "id": "a5",
+    "text": "If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.87,
+        "words_heard": 0.893,
+        "heard": "If Dan keeps that pace from 24 to 80, that adds up to more than eight years. Eight full years, every hour of them, day and night.",
+        "gen_s": 6.6
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "text": "Happy birthday to, you're not even listening.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "Happy birthday to you. You're not even listening",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c0",
+    "text": "August twenty thirty-three. Dan is thirty-one. A baby is pulling herself up on the edge of the sofa.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.75,
+        "heard": "August 20 33. Dan is 31. A baby is pulling herself up on the edge of the sofa.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 6.4,
+        "words_heard": 0.7,
+        "heard": "August 2033. Down is 31. A baby is pulling herself up on the edge of the sofa.",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.75,
+        "heard": "August 2033. Dan is 31. A baby is pulling herself up on the edge of the sofa.",
+        "gen_s": 5.3
+      }
+    ]
+  },
+  {
+    "id": "c6c",
+    "text": "And kids notice the difference between a parent who is in the room and a parent who is present.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "And kids notice the difference between a parent who is in the room and a parent who is present.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "d4b",
+    "text": "Dan's best friend from college stops texting in twenty forty-seven. Not after a fight. There just wasn't a next time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.13,
+        "words_heard": 0.857,
+        "heard": "Dan's best friend from college stops texting in 2047.  Not after a fight.  There just wasn't a next time.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "e2",
+    "text": "He meant it to be helpful. Today, he says he regrets it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "He meant it to be helpful. Today he says he regrets it.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "e8",
+    "text": "So the honest version is this. You're not weak. You're up against some of the best-funded engineering on Earth, and its job is to make \"one more\" feel free.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 8.33,
+        "words_heard": 1.0,
+        "heard": "So, the honest version is this. You're not weak. You're up against some of the best-funded  engineering on Earth, and its job is to make one more feel free.",
+        "gen_s": 6.7
+      }
+    ]
+  },
+  {
+    "id": "f7",
+    "text": "Their phone time dropped from over five hours a day to about two and a half.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Their phone time dropped from over five hours a day to about two and a half.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "January twenty seventy-nine. A hospital room. Maya's hair is white now.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 4.8,
+        "words_heard": 0.75,
+        "heard": "January 2079. A hospital room. Maya's hair is white now.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 4.53,
+        "words_heard": 0.75,
+        "heard": "January 2079 a hospital room Maya's hair is white now",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.75,
+        "heard": "January 2079. A hospital room. Maya's hair is white now.",
+        "gen_s": 4.7
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "text": "This time, Dan puts the phone face down.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "This time, Dan puts the phone face down.",
+        "gen_s": 3.1
+      }
+    ]
+  }
+]
