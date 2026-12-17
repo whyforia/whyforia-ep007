@@ -38,7 +38,11 @@ Regulă: doar ce e mai jos intră în script; unde un fapt e în mișcare (proce
 ## S7 — Ce funcționează (finalul cu speranță)
 - Castelo et al., *PNAS Nexus* 2025 (467 de participanți, experiment randomizat): internetul mobil blocat 2 săptămâni (apeluri și SMS-uri rămân) → timpul pe telefon a scăzut **de la 314 la 161 de minute pe zi**; s-au îmbunătățit starea de bine, sănătatea mintală și atenția susținută (cât să fii „cu 10 ani mai tânăr” la testul de atenție); **91%** s-au îmbunătățit la cel puțin unul dintre cele trei. De ce: au petrecut mai mult timp cu oameni, mișcare, natură.
 
-## De căutat în trecerea 2
+## Trecerea 2 (17 dec 2026, seara)
+- Sensor Tower, pagina oficială a raportului (blog, ian 2026): „5.3 trillion hours across iOS and Google Play apps (+3.8% YoY), or roughly 3.6 hours per day per mobile user” — confirmat la sursă. „>13 minutes per waking hour” apare în PDF-ul raportului (copie publică a celor 97 de pagini), nu pe blog. În script: „average smartphone user”.
+- Procesul KGM: cererile de proces nou ale Meta și Google respinse de judecătoarea Carolyn B. Kuhl la început de iunie 2026; Meta a depus notificare de apel pe 7 iul 2026, YouTube pe 13 iul 2026 (AP, 10–15 iul 2026). Meta a anunțat apel și în cazul New Mexico ($375M). Formularea din script, „As of the date this video was made, both companies are appealing”, e corectă.
+
+## De căutat în trecerea 3 (nu blochează vocea)
 - Sursa primară Sensor Tower (pagina raportului) pentru 3,6 h și „13 min per waking hour”.
 - O sursă solidă pentru timpul pe telefon al Gen Z (nu agregatoare).
 - Somnul: un studiu primar despre telefonul în dormitor (Pew dă doar percepția).
