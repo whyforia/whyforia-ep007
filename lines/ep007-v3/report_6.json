@@ -1,0 +1,200 @@
+[
+  {
+    "id": "a4b",
+    "text": "That's more than thirteen minutes out of every waking hour. Every hour you're awake, a fifth of it goes into a glass rectangle.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.87,
+        "words_heard": 0.957,
+        "heard": "That's more than 13 minutes out of every waking hour.  Every hour you're awake.  A fifth of it goes into a glass rectangle.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "b3b",
+    "text": "That's the strange part. Dan doesn't love his phone. Most days he doesn't even enjoy it. He just can't find the moment to stop.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 7.0,
+        "words_heard": 1.0,
+        "heard": "That's the strange part Dan doesn't love his phone most days. He doesn't even enjoy it. He just can't find the moment to stop",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "He means to call back. He doesn't.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "He means to call back. He doesn't.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "c6b",
+    "text": "Nobody in this story is a bad parent. Dan loves his daughter. He's just never fully there.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.6,
+        "words_heard": 0.941,
+        "heard": "Nobody in the story is a bad parent. Dan loves his daughter. He's just never fully there.",
+        "gen_s": 4.2
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "But every hour has to come from somewhere. And Dan's come from the same place every time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "But every hour has to come from somewhere and Dan's come from the same place every time",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "In two thousand and six, a young designer named Aza Raskin invented infinite scroll. No more bottom of the page.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 7.73,
+        "words_heard": 0.7,
+        "heard": "In 2006, a young designer named Azaraskin invented infinite scroll.  No more bottom of the page.",
+        "gen_s": 5.3
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 6.87,
+        "words_heard": 0.7,
+        "heard": "In 2006, a young designer named Azza Ruskin invented infinite scroll.  No more bottom of the page.",
+        "gen_s": 4.9
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 7.27,
+        "words_heard": 0.7,
+        "heard": "In 2006, a young designer named Azaraskin invented infinite scroll.  No more bottom of the page.",
+        "gen_s": 5.1
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "As of the date this video was made, both companies are appealing.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "As of the date this video was made, both companies are appealing.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "f6",
+    "text": "In twenty twenty-five, researchers blocked mobile internet on four hundred and sixty-seven people's phones for two weeks. Calls and texts still worked.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 9.0,
+        "words_heard": 0.708,
+        "heard": "In 2025, researchers blocked mobile Internet on 467 people's phones for two weeks.  Calls and texts still worked.",
+        "gen_s": 6.0
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 9.07,
+        "words_heard": 0.708,
+        "heard": "In 2025, researchers blocked mobile internet on 467 people's phones for two weeks.  Calls and texts still worked.",
+        "gen_s": 6.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 9.2,
+        "words_heard": 0.708,
+        "heard": "In 2025, researchers blocked mobile internet on 467 people's phones for two weeks.  Calls and texts still worked.",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "text": "You were invited, Dad.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 1.6,
+        "words_heard": 1.0,
+        "heard": "You were invited, Dad.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "h1",
+    "text": "We're going to be late.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 3.33,
+        "words_heard": 1.0,
+        "heard": "We're going to be late.  I mean, a late.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.6,
+        "heard": "We're gonna be late. I've regained too late.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "We're going to be late.  We're going to be late.",
+        "gen_s": 3.0
+      }
+    ]
+  }
+]
