@@ -1,0 +1,17 @@
+[
+  {
+    "id": "a5b",
+    "text": "Not in one go. In minutes. In waiting rooms, in bed, at red lights, at dinner.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 83,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 1.0,
+        "heard": "Not in one go. In minutes. In waiting rooms. In bed. At red lights. At dinner.",
+        "gen_s": 4.1
+      }
+    ]
+  }
+]
