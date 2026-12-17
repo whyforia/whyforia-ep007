@@ -1,0 +1,216 @@
+[
+  {
+    "id": "a4",
+    "text": "The average smartphone user now spends three point six hours a day inside the apps on their phone.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.833,
+        "heard": "The average smartphone user now spends 3.6 hours a day inside the apps on their phone.",
+        "gen_s": 4.3
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.6,
+        "words_heard": 0.833,
+        "heard": "The average smartphone user now spends 3.6 hours a day inside the apps on their phone.",
+        "gen_s": 4.7
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.8,
+        "words_heard": 0.833,
+        "heard": "The average smartphone user now spends 3.6 hours a day inside the apps on their phone.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "text": "And most of them have already tried to cut back. Only one in four says it really worked.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "And most of them have already tried to cut back.  Only one in four says it really worked.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "Just wanted to hear your voice, love.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 1.0,
+        "heard": "Just wanted to hear your voice, love.  I'm P2, full Lee-Kun 2.",
+        "gen_s": 4.2
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 15.0,
+        "words_heard": 1.0,
+        "heard": "Just wanted to hear your voice, love.  Chinsab the pastor can expiles into maine of trine.  He wove ones, two of is.  Chias wanted to hear your voice, love.",
+        "gen_s": 8.9
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 8.47,
+        "words_heard": 1.0,
+        "heard": "Just wanted to hear your voice love live chef wheeze and saving to breathe, too",
+        "gen_s": 5.7
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "It works in both directions. A hard day with a kid pushes a parent toward the phone. The phone makes the next hour harder.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.67,
+        "words_heard": 1.0,
+        "heard": "It works in both directions.  A hard day with a kid pushes a parent toward the phone.  The phone makes the next hour harder.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "text": "To be fair, the phone isn't the only reason. Longer work hours, empty town squares, homes so comfortable no one leaves them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 7.33,
+        "words_heard": 0.955,
+        "heard": "To be fair, the phone isn't the only reason.  Longer work hours, empty town squares,  home so comfortable no one leaves them.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "e0",
+    "text": "Halfway through Dan's life, it's fair to ask: whose fault is this? Dan's? Partly. But not only.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 6.33,
+        "words_heard": 1.0,
+        "heard": "Halfway through Dan's life it's fair to ask, whose fault is this? Dan's. Partly. But not only.",
+        "gen_s": 4.6
+      }
+    ]
+  },
+  {
+    "id": "e6b",
+    "text": "The day before, a jury in New Mexico ordered Meta to pay three hundred and seventy-five million dollars for misleading people about how safe its apps were.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 7.87,
+        "words_heard": 0.786,
+        "heard": "The day before, a jury in New Mexico ordered Meta to pay $375 million for misleading people  about how safe its apps were.",
+        "gen_s": 5.5
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 8.2,
+        "words_heard": 0.786,
+        "heard": "The day before, a jury in New Mexico ordered Meta to pay $375 million for misleading people  about how safe its apps were.",
+        "gen_s": 5.7
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 8.47,
+        "words_heard": 0.786,
+        "heard": "The day before, a jury in New Mexico ordered Meta to pay $375 million for misleading people  about how safe its apps were.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "f5",
+    "text": "And that's the good news. Because time is the one part you can take back.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "And that's the good news, because time is the one part you can take back.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "g0",
+    "text": "Back to Dan.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": true,
+        "dur_s": 1.4,
+        "words_heard": 1.0,
+        "heard": "Back to Dan",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "h0",
+    "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 37,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.8
+      },
+      {
+        "seed": 137,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 237,
+        "ok": false,
+        "dur_s": 5.93,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 4.5
+      }
+    ]
+  }
+]
