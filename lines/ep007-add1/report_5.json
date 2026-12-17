@@ -1,0 +1,17 @@
+[
+  {
+    "id": "g4b",
+    "text": "He picks up the phone out of habit. Nothing new. There hasn't been for a while.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 43,
+        "ok": true,
+        "dur_s": 4.87,
+        "words_heard": 1.0,
+        "heard": "He picks up the phone out of habit.  Nothing new.  There hasn't been for a while.",
+        "gen_s": 2.9
+      }
+    ]
+  }
+]
