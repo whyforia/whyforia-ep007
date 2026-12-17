@@ -1,0 +1,200 @@
+[
+  {
+    "id": "a3b",
+    "text": "A report from the app-tracking company Sensor Tower put a number on it for twenty twenty-five.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 4.67,
+        "words_heard": 0.833,
+        "heard": "A report from the app-tracking company Sensor Tower put a number on it for 2025.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.833,
+        "heard": "A report from the app-tracking company Sensor Tower put a number on it for 2025.",
+        "gen_s": 4.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 4.93,
+        "words_heard": 0.833,
+        "heard": "A report from the app tracking company Sensor Tower put a number on it for 2025.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "Seven in ten say they spend too much time on it.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.818,
+        "heard": "7 in 10 say they spend too much time on it.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 3.27,
+        "words_heard": 0.727,
+        "heard": "7 in 10 say they spent too much time on it.",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.818,
+        "heard": "7 in 10 say they spend too much time on it.",
+        "gen_s": 3.0
+      }
+    ]
+  },
+  {
+    "id": "b7c",
+    "text": "He does. For about half of one song.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 3.07,
+        "words_heard": 1.0,
+        "heard": "He does for about half of one song",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "text": "And more interruptions were linked to more tantrums, more frustration, more acting out.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "And more interruptions were linked to more tantrums, more frustration, more acting out.",
+        "gen_s": 4.0
+      }
+    ]
+  },
+  {
+    "id": "d2",
+    "text": "For fifteen to twenty-four-year-olds, it fell from an hour a day to thirty-five minutes.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.722,
+        "heard": "For 15 to 24-year-olds, it fell from an hour a day to 35 minutes.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 153,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.722,
+        "heard": "For 15-24 year olds, it fell from an hour a day to 35 minutes.",
+        "gen_s": 3.7
+      },
+      {
+        "seed": 253,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.722,
+        "heard": "For 15-24 year olds it fell from an hour a day to 35 minutes.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "d8",
+    "text": "And this is where most videos would stop and blame Dan. But there's a reason it's so hard to put down. Someone designed it that way.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 7.27,
+        "words_heard": 1.0,
+        "heard": "And this is where most videos would stop and blame Dan.  But there's a reason it's so hard to put down.  Someone designed it that way.",
+        "gen_s": 4.9
+      }
+    ]
+  },
+  {
+    "id": "e6",
+    "text": "The jury heard Meta's own internal words: \"If we wanna win big with teens, we must bring them in as tweens.\".",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.13,
+        "words_heard": 0.952,
+        "heard": "The jury heard Meta's own internal words.  If we want to win big with teens, we must bring them in as tweens.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "f4",
+    "text": "The damage is quieter. It's what the hours replace. The walk. The call. The face across the table.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 6.53,
+        "words_heard": 1.0,
+        "heard": "The damage is quieter. It's what the hours replace. The walk. The call. The face across the table.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "f12",
+    "text": "Now imagine what a different habit does over fifty years. That's the timeline Dan never got to see.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 5.87,
+        "words_heard": 0.944,
+        "heard": "Now imagine what a different habit does over 50 years.  That's the timeline Dan never got to see.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Eight years. Not taken in one day. Taken one minute at a time.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 53,
+        "ok": true,
+        "dur_s": 4.33,
+        "words_heard": 1.0,
+        "heard": "Eight years not taken in one day taken one minute at a time",
+        "gen_s": 3.6
+      }
+    ]
+  }
+]
