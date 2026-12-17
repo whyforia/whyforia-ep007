@@ -9,7 +9,7 @@ a1. MAYA: "We're going to be late."
 a2. Dan lifts one finger. One more minute.
 a3. Here's the thing about that minute. It never ends.
 a3b. A report from the app-tracking company Sensor Tower put a number on it for 2025.
-a4. The average person now spends three point six hours a day inside the apps on their phone.
+a4. The average smartphone user now spends three point six hours a day inside the apps on their phone.
 a4b. That's more than thirteen minutes out of every waking hour. Every hour you're awake, a fifth of it goes into a glass rectangle.
 a5. If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night.
 a6. So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one.

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "a0",
+  "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys."
+ },
+ {
+  "id": "a1",
+  "text": "We're going to be late.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "a2",
+  "text": "Dan lifts one finger. One more minute."
+ },
+ {
+  "id": "a3",
+  "text": "Here's the thing about that minute. It never ends."
+ },
+ {
+  "id": "a3b",
+  "text": "A report from the app-tracking company Sensor Tower put a number on it for twenty twenty-five."
+ },
+ {
+  "id": "a4",
+  "text": "The average smartphone user now spends three point six hours a day inside the apps on their phone."
+ },
+ {
+  "id": "a4b",
+  "text": "That's more than thirteen minutes out of every waking hour. Every hour you're awake, a fifth of it goes into a glass rectangle."
+ },
+ {
+  "id": "a5",
+  "text": "If Dan keeps that pace from twenty-four to eighty, that adds up to more than eight years. Eight full years, every hour of them, day and night."
+ },
+ {
+  "id": "a6",
+  "text": "So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one."
+ },
+ {
+  "id": "a7",
+  "text": "And at the end, the part almost nobody tells you: who built this, and the one experiment that shows how fast it can be undone."
+ },
+ {
+  "id": "b0",
+  "text": "Dan is not unusual. That's the point."
+ },
+ {
+  "id": "b1",
+  "text": "In the US, four in ten adults under thirty say they're on their phone almost constantly."
+ },
+ {
+  "id": "b2",
+  "text": "Seven in ten say they spend too much time on it."
+ },
+ {
+  "id": "b3",
+  "text": "And most of them have already tried to cut back. Only one in four says it really worked."
+ },
+ {
+  "id": "b3b",
+  "text": "That's the strange part. Dan doesn't love his phone. Most days he doesn't even enjoy it. He just can't find the moment to stop."
+ },
+ {
+  "id": "b4",
+  "text": "Happy birthday to, you're not even listening.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "b5",
+  "text": "The first thing the phone takes isn't big. It's sleep."
+ },
+ {
+  "id": "b6",
+  "text": "Six in ten adults under thirty say their phone hurts their sleep."
+ },
+ {
+  "id": "b7",
+  "text": "So Dan's twenties go like this: late nights, tired mornings, and a feed that's always one swipe longer than he planned."
+ },
+ {
+  "id": "b7b",
+  "text": "Everyone's dancing, Dan. Put it away for one song.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "b7c",
+  "text": "He does. For about half of one song."
+ },
+ {
+  "id": "b8",
+  "text": "Just wanted to hear your voice, love.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 2,
+   "identity.age": 2.0
+  },
+  "who": "MOM"
+ },
+ {
+  "id": "b9",
+  "text": "He means to call back. He doesn't."
+ },
+ {
+  "id": "c0",
+  "text": "August twenty thirty-three. Dan is thirty-one. A baby is pulling herself up on the edge of the sofa."
+ },
+ {
+  "id": "c1",
+  "text": "Dan! Look, she's walking!",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "c2",
+  "text": "He looks up. A second too late."
+ },
+ {
+  "id": "c3",
+  "text": "Researchers have a word for this: technoference. Tiny interruptions, many times a day, when a phone cuts into time with a child."
+ },
+ {
+  "id": "c4",
+  "text": "In one study of families with three-year-olds, parents whose phone use felt out of control reported more of these interruptions."
+ },
+ {
+  "id": "c5",
+  "text": "And more interruptions were linked to more tantrums, more frustration, more acting out."
+ },
+ {
+  "id": "c6",
+  "text": "It works in both directions. A hard day with a kid pushes a parent toward the phone. The phone makes the next hour harder."
+ },
+ {
+  "id": "c6b",
+  "text": "Nobody in this story is a bad parent. Dan loves his daughter. He's just never fully there."
+ },
+ {
+  "id": "c6c",
+  "text": "And kids notice the difference between a parent who is in the room and a parent who is present."
+ },
+ {
+  "id": "c7",
+  "text": "Daddy, will you walk me to school?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -2.0,
+   "pitch.pitch": 1.5
+  },
+  "who": "DAUGHTER_KID"
+ },
+ {
+  "id": "c8",
+  "text": "Next time, sweetie.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "d0",
+  "text": "Here's what nobody notices in the middle of a life. The friends don't leave. They just fade."
+ },
+ {
+  "id": "d1",
+  "text": "Over the last twenty years, the time Americans spend with other people has dropped from forty-five minutes a day to thirty-five."
+ },
+ {
+  "id": "d2",
+  "text": "For fifteen to twenty-four year olds, it fell from an hour a day to thirty-five minutes."
+ },
+ {
+  "id": "d3",
+  "text": "To be fair, the phone isn't the only reason. Longer work hours, empty town squares, homes so comfortable no one leaves them."
+ },
+ {
+  "id": "d4",
+  "text": "But every hour has to come from somewhere. And Dan's come from the same place every time."
+ },
+ {
+  "id": "d4b",
+  "text": "Dan's best friend from college stops texting in twenty forty-seven. Not after a fight. There just wasn't a next time."
+ },
+ {
+  "id": "d4c",
+  "text": "Another friend invites him to a birthday in twenty fifty-three. He means to go. He watches the photos the next morning instead."
+ },
+ {
+  "id": "d5",
+  "text": "It's your mother's funeral, Dan. Get up.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "d6",
+  "text": "I'm leaving for college tomorrow. You'll call, right?",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5
+  },
+  "who": "DAUGHTER"
+ },
+ {
+  "id": "d7",
+  "text": "He nods. Without looking up."
+ },
+ {
+  "id": "d8",
+  "text": "And this is where most videos would stop and blame Dan. But there's a reason it's so hard to put down. Someone designed it that way."
+ },
+ {
+  "id": "e0",
+  "text": "Halfway through Dan's life, it's fair to ask: whose fault is this? Dan's? Partly. But not only."
+ },
+ {
+  "id": "e1",
+  "text": "In two thousand and six, a young designer named Aza Raskin invented infinite scroll. No more bottom of the page."
+ },
+ {
+  "id": "e2",
+  "text": "He meant it to be helpful. Today, he says he regrets it."
+ },
+ {
+  "id": "e3",
+  "text": "Because the bottom of the page was a tiny moment where you decided whether to keep going. Take away the bottom, and you take away the moment."
+ },
+ {
+  "id": "e3b",
+  "text": "Every app you scroll today is built on that idea. The feed never ends, so the decision to stop is always yours alone, at the worst possible moment."
+ },
+ {
+  "id": "e4",
+  "text": "In March twenty twenty-six, a jury in Los Angeles did something no jury had done before."
+ },
+ {
+  "id": "e5",
+  "text": "It found Meta and YouTube negligent in how they designed their apps, in the case of a young woman who started on YouTube at six and Instagram at eleven."
+ },
+ {
+  "id": "e6",
+  "text": "The jury heard Meta's own internal words: \"If we wanna win big with teens, we must bring them in as tweens.\"."
+ },
+ {
+  "id": "e6b",
+  "text": "The day before, a jury in New Mexico ordered Meta to pay three hundred and seventy-five million dollars for misleading people about how safe its apps were."
+ },
+ {
+  "id": "e7",
+  "text": "As of the date this video was made, both companies are appealing."
+ },
+ {
+  "id": "e8",
+  "text": "So the honest version is this. You're not weak. You're up against some of the best-funded engineering on Earth, and its job is to make \"one more\" feel free."
+ },
+ {
+  "id": "f0",
+  "text": "Now, the other side. Because this channel doesn't do panic."
+ },
+ {
+  "id": "f1",
+  "text": "The biggest study of teenagers and screens, more than three hundred and fifty thousand of them, found the link to well-being is real, but small."
+ },
+ {
+  "id": "f2",
+  "text": "Screen time explained at most zero point four percent of how teens were doing. About the same as eating potatoes."
+ },
+ {
+  "id": "f3",
+  "text": "So the phone isn't poison. It doesn't rot your brain overnight."
+ },
+ {
+  "id": "f4",
+  "text": "The damage is quieter. It's what the hours replace. The walk. The call. The face across the table."
+ },
+ {
+  "id": "f5",
+  "text": "And that's the good news. Because time is the one part you can take back."
+ },
+ {
+  "id": "f6",
+  "text": "In twenty twenty-five, researchers blocked mobile internet on four hundred and sixty-seven people's phones for two weeks. Calls and texts still worked."
+ },
+ {
+  "id": "f7",
+  "text": "Their phone time dropped from over five hours a day to about two and a half."
+ },
+ {
+  "id": "f8",
+  "text": "And ninety-one percent got better at something: their mood, their mental health, or their focus."
+ },
+ {
+  "id": "f9",
+  "text": "On the focus test, the change was like being ten years younger."
+ },
+ {
+  "id": "f10",
+  "text": "Why? They didn't watch more TV. They saw people. They went outside. They moved."
+ },
+ {
+  "id": "f11",
+  "text": "Two weeks. That's all it took to start getting the hours back."
+ },
+ {
+  "id": "f12",
+  "text": "Now imagine what a different habit does over fifty years. That's the timeline Dan never got to see."
+ },
+ {
+  "id": "g0",
+  "text": "Back to Dan."
+ },
+ {
+  "id": "g1",
+  "text": "You were invited, Dad.",
+  "base": "Imogen_en-British_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5
+  },
+  "who": "DAUGHTER"
+ },
+ {
+  "id": "g2",
+  "text": "January twenty seventy-nine. A hospital room. Maya's hair is white now."
+ },
+ {
+  "id": "g3",
+  "text": "I used to wait for you to look up.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": 2.5,
+   "emotions.sad": 1.0,
+   "delivery.tempo": -0.5
+  },
+  "who": "MAYA_OLD"
+ },
+ {
+  "id": "g3b",
+  "text": "She isn't angry. That's what makes it hurt. She stopped being angry years ago."
+ },
+ {
+  "id": "g4",
+  "text": "February twenty eighty-two. Dan is eighty. The house is quiet. The sofa is the same."
+ },
+ {
+  "id": "g5",
+  "text": "The screen says: You've reached the end of your feed."
+ },
+ {
+  "id": "g6",
+  "text": "Eight years. Not taken in one day. Taken one minute at a time."
+ },
+ {
+  "id": "h0",
+  "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys."
+ },
+ {
+  "id": "h1",
+  "text": "We're going to be late.",
+  "base": "Savannah_en-American_F_1",
+  "controls": {
+   "room.clean": 4,
+   "delivery.conversational": 1.0
+  },
+  "who": "MAYA"
+ },
+ {
+  "id": "h2",
+  "text": "This time, Dan puts the phone face down."
+ },
+ {
+  "id": "h3",
+  "text": "Coming.",
+  "base": "Wyatt_en-American_M_1",
+  "controls": {
+   "room.clean": 4,
+   "identity.age": -0.5,
+   "delivery.conversational": 1.0
+  },
+  "who": "DAN"
+ },
+ {
+  "id": "h4",
+  "text": "You don't have to throw your phone away. You just have to notice the minute. Because the whole timeline is made of them."
+ },
+ {
+  "id": "h5",
+  "text": "If this hit a little close, watch our video on why Gen Z isn't having kids next. It's on screen now. And subscribe, we explain the real why behind what your generation gets blamed for."
+ }
+]
