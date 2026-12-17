@@ -1,0 +1,215 @@
+[
+  {
+    "id": "a0",
+    "text": "November twenty twenty-six. Dan is twenty-four. Maya is standing in the doorway with her keys.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 5.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 5.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.13,
+        "words_heard": 0.706,
+        "heard": "November 2026. Dan is 24. Maya is standing in the doorway with her keys.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "a6",
+    "text": "So let's watch the whole timeline. Every decade of Dan's life, and what the screen quietly takes from each one.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 0.95,
+        "heard": "So let's watch the whole timeline, every decade of Dan's life, and what the screen  quietity takes from each one.",
+        "gen_s": 5.8
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "text": "The first thing the phone takes isn't big. It's sleep.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "The first thing the phone takes isn't big, it's sleep.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "c1",
+    "text": "Dan! Look, she's walking!",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Dan, look, she's walking.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "text": "Daddy, will you walk me to school?",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Daddy, will you walk me to school?",
+        "gen_s": 3.1
+      }
+    ]
+  },
+  {
+    "id": "d4c",
+    "text": "Another friend invites him to a birthday in twenty fifty-three. He means to go. He watches the photos the next morning instead.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.07,
+        "words_heard": 0.87,
+        "heard": "Another friend invites him to a birthday in 2053.  He means to go.  He watches the photos the next morning instead.",
+        "gen_s": 6.0
+      }
+    ]
+  },
+  {
+    "id": "e3",
+    "text": "Because the bottom of the page was a tiny moment where you decided whether to keep going. Take away the bottom, and you take away the moment.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 7.8,
+        "words_heard": 1.0,
+        "heard": "Because the bottom of the page was a tiny moment where you decided whether to keep going.  Take away the bottom, and you take away the moment.",
+        "gen_s": 6.4
+      }
+    ]
+  },
+  {
+    "id": "f0",
+    "text": "Now, the other side. Because this channel doesn't do panic.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "Now the other side, because this channel doesn't do panic.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "And ninety-one percent got better at something: their mood, their mental health, or their focus.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.47,
+        "words_heard": 0.812,
+        "heard": "And 91% got better at something \u2013 their mood, their mental health or their focus.",
+        "gen_s": 5.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.53,
+        "words_heard": 0.812,
+        "heard": "And 91% got better at something, their mood, their mental health, or their focus.",
+        "gen_s": 5.1
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.07,
+        "words_heard": 0.812,
+        "heard": "and 91% got better at something. Their mood, their mental health or their focus.",
+        "gen_s": 5.4
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "I used to wait for you to look up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "I used to wait for you to look up and rake",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "text": "Coming.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 7.8,
+        "words_heard": 1.0,
+        "heard": "Coming scythe, coming, I vie.",
+        "gen_s": 6.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.6,
+        "words_heard": 0.0,
+        "heard": "Cummingson can fool. I would.",
+        "gen_s": 5.6
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 1.67,
+        "words_heard": 1.0,
+        "heard": "Coming, you unformed.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]
