@@ -1,0 +1,199 @@
+[
+  {
+    "id": "a1",
+    "text": "We're going to be late.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "We're going to be late.",
+        "gen_s": 1.7
+      }
+    ]
+  },
+  {
+    "id": "a7",
+    "text": "And at the end, the part almost nobody tells you: who built this, and the one experiment that shows how fast it can be undone.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.93,
+        "words_heard": 1.0,
+        "heard": "And at the end, the part almost nobody tells you who built this, and the one experiment  that shows how fast it can be undone.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "b6",
+    "text": "Six in ten adults under thirty say their phone hurts their sleep.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.87,
+        "words_heard": 0.75,
+        "heard": "6 in 10 adults under 30 say their phone hurts their sleep.",
+        "gen_s": 2.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.0,
+        "words_heard": 0.75,
+        "heard": "6 in 10 adults under 30 say their phone hurts their sleep.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.47,
+        "words_heard": 0.75,
+        "heard": "6 in 10 adults under 30 say their phone hurts their sleep.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "text": "He looks up. A second too late.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "He looks up a second too late",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "text": "Next time, sweetie.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "Next time, sweetie.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "d5",
+    "text": "It's your mother's funeral, Dan. Get up.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "It's your mother's funeral, Dan. Get up.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "e3b",
+    "text": "Every app you scroll today is built on that idea. The feed never ends, so the decision to stop is always yours alone, at the worst possible moment.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 8.53,
+        "words_heard": 1.0,
+        "heard": "Every app you scroll today is built on that idea.  The feed never ends, so the decision to stop is always yours alone, at the worst possible moment.",
+        "gen_s": 4.3
+      }
+    ]
+  },
+  {
+    "id": "f1",
+    "text": "The biggest study of teenagers and screens, more than three hundred and fifty thousand of them, found the link to well-being is real, but small.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.93,
+        "words_heard": 0.846,
+        "heard": "The biggest study of teenagers and screens, more than 350,000 of them, found the link  to well-being is real, but small.",
+        "gen_s": 3.6
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 7.47,
+        "words_heard": 0.846,
+        "heard": "The biggest study of teenagers and screens, more than 350,000 of them, found the link  to well-being is real, but small.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 7.67,
+        "words_heard": 0.846,
+        "heard": "The biggest study of teenagers and screens more than 350,000 of them found the link to  well-being is real, but small.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "f9",
+    "text": "On the focus test, the change was like being ten years younger.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.8,
+        "words_heard": 0.917,
+        "heard": "On the focus test, the change was like being 10 years younger.",
+        "gen_s": 2.4
+      }
+    ]
+  },
+  {
+    "id": "g3b",
+    "text": "She isn't angry. That's what makes it hurt. She stopped being angry years ago.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.73,
+        "words_heard": 1.0,
+        "heard": "She isn't angry, that's what makes it hurt.  She stopped being angry years ago.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "text": "You don't have to throw your phone away. You just have to notice the minute. Because the whole timeline is made of them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.27,
+        "words_heard": 0.957,
+        "heard": "You don't have to throw your phone away. You just have to notice them in it because the whole timeline is made of them",
+        "gen_s": 3.3
+      }
+    ]
+  }
+]
