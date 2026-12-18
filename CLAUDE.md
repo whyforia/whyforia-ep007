@@ -23,3 +23,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-18 | Grafică: `scenes_ep007.py` (~150 de desene), toate cadrele ≤ 4,9 s, 0 reframe-uri; ștampila de capitol se desenează ultima (era acoperită de fundal), data trece în dreapta sus când apare capitolul; audit_frames: 0 erori (SCALE rămas = copii lângă adulți, intenționat); audit_text_boxes corectat |
 | 2026-12-18 | Mix 8:18 (−14 LUFS, LRA 2,5). **1080p: Release `ep007-render-1`** (+ 720p). ASR pe mix (medium.en): doar cifre scrise altfel. Subtitrare EN `episodes/publish/007-captions-en.srt` (198 de replici, cifrele ca cifre), pachetul `episodes/publish/007-youtube.md`. 4K așteaptă acordul proprietarului |
 
+| 2026-12-18 | **4K: Release `ep007-render-2`** (`whyforia_ep007_scale2.mp4`). Proprietarul: se urcă unlisted (nu-i place episodul; urmează ep. 008 pe GTA 6) |
