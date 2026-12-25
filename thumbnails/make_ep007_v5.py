@@ -17,6 +17,7 @@ W, H = N.W, N.H
 TAU = 2 * math.pi
 WHITE = (1, 1, 1)
 YEL = hx("FFD23F")
+MOOD_DAN, MOOD_MAYA = os.environ.get("MD", "flat"), os.environ.get("MM", "grin")
 BABY_GIRL = dict(P.CAST["leo1"], shirt="FF9EC4", pants="FF9EC4")
 
 
@@ -27,9 +28,11 @@ def room(c, wall="2A2F6E", floor="3A2A4A"):
     c.new_path(); c.move_to(0, 860); c.line_to(W, 860); stroke(c, 6)
 
 
-def lamp(c, x, y):
+def lamp(c, x, y, fy=860):
     N.light_pool(c, x, y + 120, 520, col=(1.0, 0.82, 0.5), a=0.4)
-    c.new_path(); c.move_to(x, y + 40); c.line_to(x, 860); stroke(c, 10, hx("3B2C22"))
+    c.new_path(); c.move_to(x, y + 40); c.line_to(x, fy - 8); stroke(c, 10, hx("3B2C22"))
+    c.save(); c.translate(x, fy - 8); c.scale(1, 0.3); c.new_path(); c.arc(0, 0, 60, 0, TAU); c.restore()
+    fs(c, hx("3B2C22"), 6)                                                              # base standing on the floor
     c.new_path(); c.move_to(x - 90, y + 50); c.line_to(x - 55, y - 60); c.line_to(x + 55, y - 60); c.line_to(x + 90, y + 50)
     c.close_path(); fs(c, hx("FFE0A0"), 7)
 
@@ -103,15 +106,17 @@ def var_g():
     c.new_path(); c.arc(1260, 395, 28, 0, TAU); c.set_source_rgb(*hx("FFF3C4")); c.fill()
     c.new_path(); c.move_to(1165, 330); c.line_to(1165, 590); stroke(c, 8)
     N.rrect(c, 1000, 330, 330, 260, 10); stroke(c, 8)
-    lamp(c, 1690, 560)
+    lamp(c, 1690, 560, fy - 20)
     c.save(); c.translate(960, fy - 5); c.scale(1, 0.22)                                # round rug under the baby
     c.new_path(); c.arc(0, 0, 330, 0, TAU); c.restore(); fs(c, hx("C9A0DC"), 7)
     for (bx, by, col, ch) in ((1180, fy - 30, "FFD23F", "A"), (1250, fy - 22, "3DDC97", "B")):   # toy blocks
         N.rrect(c, bx - 30, by - 60, 60, 60, 6); fs(c, hx(col), 5)
     N.light_pool(c, 450, fy - 0.68 * 1150 + 150, 190, a=0.45)                         # the phone light round his face
-    P.person(c, "dan24", 430, fy, 0.68, pose="phone", mood="smile", look=(0.4, 1.7))
+    P.person(c, "dan24", 430, fy, 0.68, pose="phone", mood=MOOD_DAN, look=(0.4, 1.7))
     toddler(c, 930, fy, 0.8)                                                           # first steps, towards Dad
-    P.person(c, "maya24", 1500, fy, 0.66, pose="clap", mood="grin", look=(-1.3, 0.3))
+    c.save(); c.translate(1470, 0); c.scale(-1, 1)                                     # mirrored: she points left, at the baby
+    P.person(c, "maya24", 0, fy, 0.66, pose="point_down", mood=MOOD_MAYA, look=(1.3, 0.6))
+    c.restore()
     c.restore()
     N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 170, 165, WHITE, ink=13, align="center")
     return s
