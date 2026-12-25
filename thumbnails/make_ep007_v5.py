@@ -139,46 +139,46 @@ def couch(c, x, sy, w, fy):
 
 
 def var_g():
-    """Rethought again (owner, 20:38): no sofa (a front-view sitter reads as standing). Everyone on the floor of
-    the living room: Dan standing on the left, eyes down on his phone, smiling at it; the toddler taking her first
-    steps towards him, arms out; Maya on the right clapping. Full-body ep. 008 cast: young, slim."""
+    """Owner (20:44): Dan stands IN FRONT of the child: he is in the foreground, closest to us, eyes on his phone;
+    behind him the toddler takes her first steps towards his back; further back Maya points at her, delighted."""
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
-    fy = 1030
-    z = 1.04
-    c.save(); c.translate(-960 * (z - 1), -fy * (z - 1)); c.scale(z, z)
+    fy = 900                                                                     # floor line where the baby stands
     g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *hx("323A86")); g.add_color_stop_rgb(1, *hx("1D2056"))
     c.set_source(g); c.paint()
-    c.new_path(); c.rectangle(0, fy - 40, W, 200); c.set_source_rgb(*hx("4A3B5E")); c.fill()
-    c.new_path(); c.move_to(0, fy - 40); c.line_to(W, fy - 40); stroke(c, 6)
-    N.rrect(c, 1000, 330, 330, 260, 10); fs(c, hx("16204A"), 8)                        # window, night outside
-    c.new_path(); c.arc(1260, 395, 28, 0, TAU); c.set_source_rgb(*hx("FFF3C4")); c.fill()
-    c.new_path(); c.move_to(1165, 330); c.line_to(1165, 590); stroke(c, 8)
-    N.rrect(c, 1000, 330, 330, 260, 10); stroke(c, 8)
-    lamp(c, 1690, 560, fy - 20)
-    c.save(); c.translate(960, fy - 5); c.scale(1, 0.22)                                # round rug under the baby
-    c.new_path(); c.arc(0, 0, 330, 0, TAU); c.restore(); fs(c, hx("C9A0DC"), 7)
-    for (bx, by, col, ch) in ((1180, fy - 30, "FFD23F", "A"), (1250, fy - 22, "3DDC97", "B")):   # toy blocks
-        N.rrect(c, bx - 30, by - 60, 60, 60, 6); fs(c, hx(col), 5)
-    N.light_pool(c, 640, fy - 0.68 * 1150 + 150, 190, a=0.45)                         # the phone light round his face
+    c.new_path(); c.rectangle(0, 760, W, 400); c.set_source_rgb(*hx("4A3B5E")); c.fill()
+    c.new_path(); c.move_to(0, 760); c.line_to(W, 760); stroke(c, 6)
+    N.rrect(c, 980, 330, 300, 230, 10); fs(c, hx("16204A"), 8)                      # window, night outside
+    c.new_path(); c.arc(1220, 390, 26, 0, TAU); c.set_source_rgb(*hx("FFF3C4")); c.fill()
+    c.new_path(); c.move_to(1130, 330); c.line_to(1130, 560); stroke(c, 8)
+    N.rrect(c, 980, 330, 300, 230, 10); stroke(c, 8)
+    lamp(c, 1760, 470, 790)
+    # Maya, further back, pointing at the baby
+    Pm = P.CAST["maya24"]; top_m = -Pm["h"] + 285
+    person_arms(c, "maya24", 1500, 800, 0.55, [(1, (300, top_m + 330), "point", None, 0.4),
+                                               (-1, (-10, top_m + 150), "open", None, 0.6)],
+                mirror=True, mood=MOOD_MAYA, look=(1.4, 0.9))
+    # the toddler in the middle, walking towards Dad's back
+    c.save(); c.translate(1100, fy - 5); c.scale(1, 0.22)
+    c.new_path(); c.arc(0, 0, 260, 0, TAU); c.restore(); fs(c, hx("C9A0DC"), 7)
+    for (bx, by, col) in ((1330, fy - 10, "FFD23F"), (1395, fy - 2, "3DDC97")):
+        N.rrect(c, bx - 26, by - 52, 52, 52, 6); fs(c, hx(col), 5)
+    toddler(c, 1100, fy, 0.72)
+    # Dan in the foreground, closest to us, the phone in both hands
     Pd = P.CAST["dan24"]; top_d = -Pd["h"] + 285
-    person_arms(c, "dan24", 640, fy, 0.68, [(-1, (-44, top_d + 250), "grip", 0.0, 0.5),
-                                            (1, (44, top_d + 250), "grip", math.pi, 0.5)],
+    sd, xd, yd = 1.02, 600, 1420
+    N.light_pool(c, xd, yd + sd * (-Pd["h"] + 300), 260, a=0.45)
+    person_arms(c, "dan24", xd, yd, sd, [(-1, (-44, top_d + 250), "grip", 0.0, 0.5),
+                                         (1, (44, top_d + 250), "grip", math.pi, 0.5)],
                 mood=MOOD_DAN, look=(0.0, 1.7))
-    c.save(); c.translate(640, fy); c.scale(0.68, 0.68)                                   # the phone, back to us
+    c.save(); c.translate(xd, yd); c.scale(sd, sd)
     N.rrect(c, -40, top_d + 150, 80, 140, 14); fs(c, hx("1C1F2B"), 6)
     c.new_path(); c.arc(-20, top_d + 172, 8, 0, TAU); fs(c, hx("0B0D14"), 3)
     c.new_path(); c.move_to(-36, top_d + 152); c.line_to(36, top_d + 152); stroke(c, 5, (0.6, 0.85, 1.0))
-    for sx in (-1, 1):                                                                    # fingers over the edges
+    for sx in (-1, 1):
         for k in range(3):
             capsule(c, sx * 40, top_d + 205 + k * 20, sx * 28, top_d + 205 + k * 20, 11, hx(Pd["skin"]), ol=3)
     c.restore()
-    toddler(c, 900, fy, 0.8)                                                           # first steps, towards Dad
-    Pm = P.CAST["maya24"]; top_m = -Pm["h"] + 285; head_m = -Pm["h"] + 135
-    person_arms(c, "maya24", 1400, fy, 0.66, [(1, (300, top_m + 300), "point", None, 0.4),       # points at the baby
-                                              (-1, (-10, top_m + 150), "open", None, 0.6)], # hand on her chest
-                mirror=True, mood=MOOD_MAYA, look=(1.4, 0.8))
-    c.restore()
-    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 170, 165, WHITE, ink=13, align="center")
+    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 1210, 175, 150, WHITE, ink=13, align="center")
     return s
 
 
