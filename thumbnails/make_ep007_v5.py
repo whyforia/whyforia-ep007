@@ -34,6 +34,24 @@ def lamp(c, x, y):
     c.close_path(); fs(c, hx("FFE0A0"), 7)
 
 
+def slim_bust(c, key, x, y, s, mood="flat", look=(0.0, 0.2), glow=None):
+    """A young, slim bust: narrow shoulders that slope, a slim neck, a fitted hoodie (N.bust is too wide)."""
+    Pc = P.CAST[key]
+    shirt = hx(Pc["shirt"])
+    c.save(); c.translate(x, y); c.scale(s, s)
+    w = 140 if Pc.get("female") else 160
+    c.new_path(); c.move_to(-34, 120); c.curve_to(-90, 150, -w, 165, -w - 12, 250); c.line_to(-w - 20, 600)
+    c.line_to(w + 20, 600); c.line_to(w + 12, 250); c.curve_to(w, 165, 90, 150, 34, 120); c.close_path()
+    fs(c, shirt, 8)
+    c.new_path(); c.move_to(-70, 150); c.curve_to(-35, 205, 35, 205, 70, 150); stroke(c, 7, hx(Pc.get("hood") or Pc["shirt"]))
+    for sx in (-1, 1):
+        c.new_path(); c.move_to(sx * 22, 192); c.line_to(sx * 25, 280); stroke(c, 4, WHITE)
+    c.new_path(); c.rectangle(-28 if Pc.get("female") else -32, 92, 56 if Pc.get("female") else 64, 64)
+    fs(c, hx(Pc["skin"]), 7)
+    P.head(c, Pc, mood=mood, look=look, glow=glow)
+    c.restore()
+
+
 def toddler(c, x, y, k=1.0):
     """A one-year-old girl taking her first steps (feet at x, y): big round head, short chubby body and limbs,
     both arms reaching out to the left (towards Dad), leaning forward a little."""
@@ -64,12 +82,10 @@ def var_g():
     lamp(c, 1800, 420)
     S.sofa(c, 420, 820, 700)
     N.light_pool(c, 420, 620, 330, a=0.5)
-    N.bust(c, "dan30", 420, 560, 1.5, mood="flat", look=(0.0, 0.7))                          # on the sofa, eyes on the phone
-    N.phone_back(c, 420, 960, 0.95, hx(P.CAST["dan30"]["skin"]))
+    slim_bust(c, "dan24", 430, 540, 1.55, mood="smile", look=(0.0, 0.8))   # eyes on the phone
+    N.phone_back(c, 430, 960, 0.85, hx(P.CAST["dan24"]["skin"]))
     toddler(c, 1010, 1020, 1.25)                                                                # first steps
-    N.GLOW = (1.0, 0.85, 0.6)
-    N.bust(c, "maya24", 1480, 600, 1.5, mood="grin", look=(-1.4, 0.3))
-    N.GLOW = (0.55, 0.8, 1.0)
+    slim_bust(c, "maya24", 1470, 560, 1.55, mood="grin", look=(-1.4, 0.3))
     N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 180, 175, WHITE, ink=14, align="center")
     return s
 
