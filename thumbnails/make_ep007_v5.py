@@ -177,11 +177,9 @@ def var_g():
     N.light_pool(c, xd, yd + sd * (-Pd["h"] + 300), 260, a=0.45)
     person_arms(c, "dan24", xd, yd, sd, [(-1, (-44, top_d + 250), "grip", 0.0, 0.5),
                                          (1, (44, top_d + 250), "grip", math.pi, 0.5)],
-                mood="worried", look=(0.15, 3.0))                                   # eyes down on the phone, stressed
+                mood="flat", look=(0.15, 3.0))                                      # eyes down on the phone, neutral
     c.save(); c.translate(xd, yd); c.scale(sd, sd)
     hy_d = -Pd["h"] + 135                                                                # head centre
-    c.new_path(); c.move_to(112, hy_d - 70); c.curve_to(96, hy_d - 40, 98, hy_d - 22, 112, hy_d - 22)   # sweat drop
-    c.curve_to(126, hy_d - 22, 128, hy_d - 40, 112, hy_d - 70); c.close_path(); fs(c, hx("9FD8FF"), 4)
     N.rrect(c, -40, top_d + 150, 80, 140, 14); fs(c, hx("1C1F2B"), 6)
     c.new_path(); c.arc(-20, top_d + 172, 8, 0, TAU); fs(c, hx("0B0D14"), 3)
     c.new_path(); c.move_to(-36, top_d + 152); c.line_to(36, top_d + 152); stroke(c, 5, (0.6, 0.85, 1.0))
