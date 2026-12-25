@@ -187,7 +187,7 @@ def var_g():
         for k in range(3):
             capsule(c, sx * 40, top_d + 205 + k * 20, sx * 28, top_d + 205 + k * 20, 11, hx(Pd["skin"]), ol=3)
     c.restore()
-    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 1210, 175, 150, WHITE, ink=13, align="center")
+    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 1230, 165, 178, WHITE, ink=14, align="center")
     return s
 
 
