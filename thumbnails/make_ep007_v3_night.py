@@ -140,7 +140,7 @@ def var_c():
     phone_back(c, 960, 1000, 1.2, hx(P.CAST["dan24"]["skin"]))
     ink_text(c, "2026", 300, 600, 130, WHITE, ink=10)
     ink_text(c, "2082", 1620, 600, 130, WHITE, ink=10)
-    title(c, "5 MINUTES.")
+    title(c, "ONE MORE MINUTE.", size=170, y=160)
     return s
 
 
