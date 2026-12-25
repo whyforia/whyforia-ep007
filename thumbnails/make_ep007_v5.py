@@ -76,17 +76,44 @@ def toddler(c, x, y, k=1.0):
     S.baby_face(c, x - 10 * k, y - 360 * k, 105 * k, mood="happy", bow=True)
 
 
+def couch(c, x, sy, w, fy):
+    """Sofa facing us whose seat cushion top is at sy and whose base stands on the floor fy (so a seated person's
+    feet, at sy + 0.30*H*s, land on the same floor)."""
+    col = hx("4E5A9E")
+    N.rrect(c, x - w / 2, sy - 260, w, 300, 40); fs(c, hx("3F4A8A"), 8)                 # back
+    N.rrect(c, x - w / 2 + 20, sy - 10, w - 40, fy - sy - 20, 18); fs(c, hx("44508F"), 8)  # base under the cushion
+    N.rrect(c, x - w / 2 + 30, sy - 20, w - 60, 70, 24); fs(c, hx("6371B8"), 8)          # seat cushion
+    for sd in (-1, 1):
+        N.rrect(c, x + sd * (w / 2) - 45, sy - 140, 90, fy - sy + 120, 30); fs(c, col, 8)  # arms down to the floor
+
+
 def var_g():
+    """Rethought again (owner, 20:38): no sofa (a front-view sitter reads as standing). Everyone on the floor of
+    the living room: Dan standing on the left, eyes down on his phone, smiling at it; the toddler taking her first
+    steps towards him, arms out; Maya on the right clapping. Full-body ep. 008 cast: young, slim."""
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
-    room(c)
-    lamp(c, 1800, 420)
-    S.sofa(c, 420, 820, 700)
-    N.light_pool(c, 420, 620, 330, a=0.5)
-    slim_bust(c, "dan24", 430, 540, 1.55, mood="smile", look=(0.0, 0.8))   # eyes on the phone
-    N.phone_back(c, 430, 960, 0.85, hx(P.CAST["dan24"]["skin"]))
-    toddler(c, 1010, 1020, 1.25)                                                                # first steps
-    slim_bust(c, "maya24", 1470, 560, 1.55, mood="grin", look=(-1.4, 0.3))
-    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 180, 175, WHITE, ink=14, align="center")
+    fy = 1030
+    z = 1.17
+    c.save(); c.translate(-960 * (z - 1), -fy * (z - 1)); c.scale(z, z)
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *hx("323A86")); g.add_color_stop_rgb(1, *hx("1D2056"))
+    c.set_source(g); c.paint()
+    c.new_path(); c.rectangle(0, fy - 40, W, 200); c.set_source_rgb(*hx("4A3B5E")); c.fill()
+    c.new_path(); c.move_to(0, fy - 40); c.line_to(W, fy - 40); stroke(c, 6)
+    N.rrect(c, 1000, 330, 330, 260, 10); fs(c, hx("16204A"), 8)                        # window, night outside
+    c.new_path(); c.arc(1260, 395, 28, 0, TAU); c.set_source_rgb(*hx("FFF3C4")); c.fill()
+    c.new_path(); c.move_to(1165, 330); c.line_to(1165, 590); stroke(c, 8)
+    N.rrect(c, 1000, 330, 330, 260, 10); stroke(c, 8)
+    lamp(c, 1690, 560)
+    c.save(); c.translate(960, fy - 5); c.scale(1, 0.22)                                # round rug under the baby
+    c.new_path(); c.arc(0, 0, 330, 0, TAU); c.restore(); fs(c, hx("C9A0DC"), 7)
+    for (bx, by, col, ch) in ((1180, fy - 30, "FFD23F", "A"), (1250, fy - 22, "3DDC97", "B")):   # toy blocks
+        N.rrect(c, bx - 30, by - 60, 60, 60, 6); fs(c, hx(col), 5)
+    N.light_pool(c, 450, fy - 0.68 * 1150 + 150, 190, a=0.45)                         # the phone light round his face
+    P.person(c, "dan24", 430, fy, 0.68, pose="phone", mood="smile", look=(0.4, 1.7))
+    toddler(c, 930, fy, 0.8)                                                           # first steps, towards Dad
+    P.person(c, "maya24", 1500, fy, 0.66, pose="clap", mood="grin", look=(-1.3, 0.3))
+    c.restore()
+    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 170, 165, WHITE, ink=13, align="center")
     return s
 
 
