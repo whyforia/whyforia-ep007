@@ -43,11 +43,12 @@ def toddler(c, x, y, k=1.0):
         N.rrect(c, sx * 34 - 24, -120, 48, 100, 22); fs(c, pink, 6)
         c.new_path(); c.save(); c.translate(sx * 34 - 8, -14); c.scale(1.5, 1.0); c.arc(0, 0, 22, 0, TAU); c.restore()
         fs(c, WHITE, 6)
-    # arms reaching to the left: short, chubby, open little hands
-    for dy, ang in ((-235, 0.25), (-205, -0.05)):
-        c.save(); c.translate(-40, dy); c.rotate(math.pi + ang)
-        N.rrect(c, 0, -20, 110, 40, 20); fs(c, pink, 6)
-        c.new_path(); c.arc(122, 0, 22, 0, TAU); fs(c, skin, 5)
+    # arms: one from each shoulder, raised out for balance like a toddler's first steps; the left one
+    # (nearer Dad) reaches further towards him. Drawn before the body so the shoulders sit under the onesie.
+    for sx, ang, ln in ((-1, 0.5, 120), (1, 0.35, 105)):
+        c.save(); c.translate(sx * 52, -248); c.rotate(-sx * ang if sx > 0 else math.pi + ang)
+        N.rrect(c, 0, -19, ln, 38, 19); fs(c, pink, 6)
+        c.new_path(); c.arc(ln + 12, 0, 21, 0, TAU); fs(c, skin, 5)
         c.restore()
     # onesie body: round, wider at the bottom (nappy)
     c.new_path(); c.move_to(-60, -270); c.curve_to(-95, -200, -100, -130, -78, -100)
