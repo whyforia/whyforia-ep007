@@ -138,8 +138,6 @@ def var_c():
     bust(c, "dan80", 960, 480, 2.15, mood="sad", look=(0.0, 0.4), clip_half=1)
     c.new_path(); c.move_to(960, 0); c.line_to(960, 1080); stroke(c, 8, INK)                   # the seam
     phone_back(c, 960, 1000, 1.2, hx(P.CAST["dan24"]["skin"]))
-    ink_text(c, "2026", 300, 600, 130, WHITE, ink=10)
-    ink_text(c, "2082", 1620, 600, 130, WHITE, ink=10)
     pass  # no text at the top (owner, 25 Dec 16:32)
     return s
 
