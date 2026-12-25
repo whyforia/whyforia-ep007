@@ -97,9 +97,17 @@ def person_arms(c, key, x, y, s, arms, mirror=False, **kw):
     col = hx(Pc.get("coat") or Pc["shirt"]); skin = hx(Pc["skin"])
     for side, (hx_, hy_), kind, ang, eo in arms:
         sx_, sy_ = (side * (sh - 14), top + 34)
-        P.arm(c, sx_, sy_, hx_, hy_, col, 46, side, skin, hand=False, elbow_out=eo)
+        if eo == "straight":                                                # an almost straight arm, a soft bend
+            mx, my = (sx_ + hx_) / 2, (sy_ + hy_) / 2
+            dx, dy = hx_ - sx_, hy_ - sy_; L = math.hypot(dx, dy) or 1
+            nx, ny = -dy / L, dx / L
+            if nx * side < 0:
+                nx, ny = -nx, -ny
+            P.arm(c, sx_, sy_, hx_, hy_, col, 46, side, skin, hand=False, elbow=(mx + nx * 10, my + ny * 10))
+        else:
+            P.arm(c, sx_, sy_, hx_, hy_, col, 46, side, skin, hand=False, elbow_out=eo)
         a = ang if ang is not None else math.atan2(hy_ - sy_, hx_ - sx_)
-        hand(c, hx_, hy_, a, skin, kind, side=-side)
+        hand(c, hx_, hy_, a, skin, kind, side=(side if kind == "open" else -side))
     c.restore()
 
 
@@ -154,8 +162,8 @@ def var_g():
     lamp(c, 1760, 470, 790)
     # Maya, further back, pointing at the baby
     Pm = P.CAST["maya24"]; top_m = -Pm["h"] + 285
-    person_arms(c, "maya24", 1500, 800, 0.55, [(1, (300, top_m + 330), "point", None, 0.4),
-                                               (-1, (-10, top_m + 150), "open", None, 0.6)],
+    person_arms(c, "maya24", 1500, 800, 0.55, [(1, (330, top_m + 400), "point", None, "straight"),   # points at her
+                                               (-1, (-150, top_m + 390), "open", None, "straight")],  # other arm relaxed
                 mirror=True, mood=MOOD_MAYA, look=(1.4, 0.9))
     # the toddler in the middle, walking towards Dad's back
     c.save(); c.translate(1100, fy - 5); c.scale(1, 0.22)
