@@ -1,0 +1,98 @@
+"""ep007 thumbnails v5 (owner, 25 Dec 2026, 20:07: same style, a different scene). Scenes straight from the script:
+  G  c1  "She's walking!": the baby's first steps towards Dan, Maya thrilled, Dan on the sofa lit by his phone
+  H  g3  hospital, 2079: Maya old in the bed looking at him, Dan old beside her, lit by his phone    "LOOK UP."
+  K  a0/a2: Dan at 24 on his bed with the phone at night; his shadow on the wall is an old hunched man   "JUST ONE MORE."
+"""
+import os, sys, math
+sys.path.insert(0, "/home/claude/whyforia-ep007/thumbnails")
+sys.path.insert(0, "/home/claude/whyforia-ep008/graphics/motion")
+os.environ.setdefault("WHY_SCALE", "1")
+import make_ep007_v3_night as N
+import cairo
+import people08 as P
+import scenes_ep008 as S
+from face08 import INK, hx, fs, stroke
+
+W, H = N.W, N.H
+TAU = 2 * math.pi
+WHITE = (1, 1, 1)
+YEL = hx("FFD23F")
+BABY_GIRL = dict(P.CAST["leo1"], shirt="FF9EC4", pants="FF9EC4")
+
+
+def room(c, wall="2A2F6E", floor="3A2A4A"):
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *hx(wall)); g.add_color_stop_rgb(1, *hx("12143A"))
+    c.set_source(g); c.paint()
+    c.new_path(); c.rectangle(0, 860, W, 220); c.set_source_rgb(*hx(floor)); c.fill()
+    c.new_path(); c.move_to(0, 860); c.line_to(W, 860); stroke(c, 6)
+
+
+def lamp(c, x, y):
+    N.light_pool(c, x, y + 120, 520, col=(1.0, 0.82, 0.5), a=0.4)
+    c.new_path(); c.move_to(x, y + 40); c.line_to(x, 860); stroke(c, 10, hx("3B2C22"))
+    c.new_path(); c.move_to(x - 90, y + 50); c.line_to(x - 55, y - 60); c.line_to(x + 55, y - 60); c.line_to(x + 90, y + 50)
+    c.close_path(); fs(c, hx("FFE0A0"), 7)
+
+
+def var_g():
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
+    room(c)
+    lamp(c, 1800, 420)
+    S.sofa(c, 420, 820, 700)
+    N.light_pool(c, 420, 620, 330, a=0.5)
+    N.bust(c, "dan30", 420, 560, 1.5, mood="flat", look=(0.0, 0.7))                          # on the sofa, eyes on the phone
+    N.phone_back(c, 420, 960, 0.95, hx(P.CAST["dan30"]["skin"]))
+    P.person(c, "leo1", 950, 1000, 1.25, pose="hand_up_small", mood="grin", look=(-1.4, 0.0), P=BABY_GIRL)   # first steps
+    N.GLOW = (1.0, 0.85, 0.6)
+    N.bust(c, "maya24", 1480, 600, 1.5, mood="grin", look=(-1.4, 0.3))
+    N.GLOW = (0.55, 0.8, 1.0)
+    N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 180, 175, WHITE, ink=14, align="center")
+    return s
+
+
+def var_h():
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
+    g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *hx("2E4A7A")); g.add_color_stop_rgb(1, *hx("101A33"))
+    c.set_source(g); c.paint()
+    N.rrect(c, 1380, 130, 420, 300, 10); fs(c, hx("1B2350"), 8)                       # hospital window at night
+    c.new_path(); c.arc(1660, 220, 40, 0, TAU); c.set_source_rgb(*hx("FFF3C4")); c.fill()
+    N.rrect(c, 120, 260, 260, 170, 14); fs(c, hx("15161C"), 7)                          # heart monitor with a trace
+    c.new_path(); c.move_to(140, 350)
+    for x, y in ((190, 350), (210, 300), (230, 390), (250, 350), (360, 350)):
+        c.line_to(x, y)
+    stroke(c, 6, hx("3DDC97"))
+    # her bed: pillow and blanket, Maya old, head on the pillow, looking at him
+    N.rrect(c, 160, 620, 900, 460, 40); fs(c, hx("D9E3F2"), 8)
+    N.rrect(c, 220, 560, 420, 200, 90); fs(c, WHITE, 8)
+    old_maya = dict(P.CAST["mom"])
+    c.save(); c.translate(430, 640); c.scale(1.25, 1.25); c.rotate(-0.25); P.head(c, old_maya, mood="sad", look=(1.4, 0.2)); c.restore()
+    c.new_path(); c.move_to(160, 820); c.curve_to(500, 760, 800, 760, 1060, 820); c.line_to(1060, 1080); c.line_to(160, 1080)
+    c.close_path(); fs(c, hx("8FB3E8"), 8)
+    # Dan old in a chair beside her, lit by the phone, looking down
+    N.bust(c, "dan80", 1390, 640, 1.75, mood="flat", look=(0.0, 0.7), tired=True)
+    N.phone_back(c, 1390, 1010, 1.0, hx(P.CAST["dan80"]["skin"]))
+    N.ink_text(c, "LOOK UP.", 960, 210, 230, WHITE, ink=14, align="center")
+    return s
+
+
+def var_k():
+    s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
+    room(c, wall="3B3F8A", floor="2B2238")
+    # the shadow on the wall: Dan at 80, much bigger, the same phone
+    sh = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); sc = cairo.Context(sh)
+    N.bust(sc, "dan80", 1250, 470, 2.4, mood="sad", look=(0, 0.6))
+    c.save(); c.set_source_rgba(0.04, 0.04, 0.16, 0.8); c.mask_surface(sh, 0, 0); c.restore()
+    N.rrect(c, 260, 760, 1100, 360, 40); fs(c, hx("4E5A9E"), 8)                           # his bed
+    N.rrect(c, 330, 640, 520, 170, 80); fs(c, hx("D9DEF2"), 8)                            # pillow
+    N.light_pool(c, 700, 720, 380, a=0.5)
+    N.bust(c, "dan24", 700, 640, 1.6, mood="flat", look=(0.0, 0.7), tired=True)
+    N.phone_back(c, 700, 1040, 1.0, hx(P.CAST["dan24"]["skin"]))
+    N.ink_text(c, "JUST ONE MORE.", 960, 180, 190, WHITE, ink=14, align="center")
+    return s
+
+
+if __name__ == "__main__":
+    out = "/home/claude/whyforia-ep007/thumbnails/v5"
+    os.makedirs(out, exist_ok=True)
+    for n, f in (("G_shes_walking", var_g), ("H_look_up", var_h), ("K_shadow", var_k)):
+        f().write_to_png(f"{out}/ep007_thumb_v5_{n}.png"); print(n)
