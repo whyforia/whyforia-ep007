@@ -55,6 +55,54 @@ def slim_bust(c, key, x, y, s, mood="flat", look=(0.0, 0.2), glow=None):
     c.restore()
 
 
+def capsule(c, x0, y0, x1, y1, w, col, ol=4):
+    c.new_path(); c.move_to(x0, y0); c.line_to(x1, y1)
+    c.set_line_cap(cairo.LINE_CAP_ROUND)
+    c.set_source_rgb(*INK); c.set_line_width(w + 2 * ol); c.stroke_preserve()
+    c.set_source_rgb(*col); c.set_line_width(w); c.stroke()
+    c.set_line_cap(cairo.LINE_CAP_BUTT)
+
+
+def hand(c, x, y, ang, skin, kind="open", side=1):
+    """A readable cartoon hand at thumbnail size (local units, adult lw=46): a palm with separate fingers and a
+    thumb. kind: open (fingers spread), point (index out, others curled), grip (fingers wrapped on an edge)."""
+    c.save(); c.translate(x, y); c.rotate(ang)
+    if kind == "open":                                                            # palm first, fingers on top
+        capsule(c, 0, side * 10, 12, side * 36, 13, skin)                         # thumb
+        c.new_path(); c.save(); c.scale(1.0, 0.85); c.arc(0, 0, 22, 0, TAU); c.restore(); fs(c, skin, 4)
+        for k, (yy, L) in enumerate(((-15, 30), (-5, 36), (5, 35), (15, 28))):
+            capsule(c, 14, yy, 14 + L, yy * 1.15, 9, skin, ol=3)
+    elif kind == "point":
+        capsule(c, 10, 0, 54, 0, 12, skin)                                        # index finger
+        capsule(c, 0, side * 12, 14, side * 26, 13, skin)                         # thumb
+    elif kind == "grip":
+        for k in range(3):
+            capsule(c, 6, -12 + k * 12, 22, -12 + k * 12, 11, skin)
+    if kind != "open":
+        c.new_path(); c.save(); c.scale(1.0, 0.85); c.arc(0, 0, 22, 0, TAU); c.restore(); fs(c, skin, 4)   # palm
+    if kind == "point":
+        for k in range(3):                                                        # curled fingers
+            c.new_path(); c.arc(16, -8 + k * 8, 7, -1.2, 1.2); stroke(c, 3, INK, 0.6)
+    c.restore()
+
+
+def person_arms(c, key, x, y, s, arms, mirror=False, **kw):
+    """people08.person without its arms, then real arms with readable hands. arms = list of
+    (side, hand_xy_local, kind, angle or None, elbow_out)."""
+    Pc = P.CAST[key]
+    c.save(); c.translate(x, y); c.scale(-s if mirror else s, s)
+    P.person(c, key, 0, 0, 1.0, arms=(False, False), **kw)
+    H_ = Pc["h"]; top = -H_ + 135 + 150
+    sh = 126 if Pc.get("female") else 150
+    col = hx(Pc.get("coat") or Pc["shirt"]); skin = hx(Pc["skin"])
+    for side, (hx_, hy_), kind, ang, eo in arms:
+        sx_, sy_ = (side * (sh - 14), top + 34)
+        P.arm(c, sx_, sy_, hx_, hy_, col, 46, side, skin, hand=False, elbow_out=eo)
+        a = ang if ang is not None else math.atan2(hy_ - sy_, hx_ - sx_)
+        hand(c, hx_, hy_, a, skin, kind, side=-side)
+    c.restore()
+
+
 def toddler(c, x, y, k=1.0):
     """A one-year-old girl taking her first steps (feet at x, y): big round head, short chubby body and limbs,
     both arms reaching out to the left (towards Dad), leaning forward a little."""
@@ -96,7 +144,7 @@ def var_g():
     steps towards him, arms out; Maya on the right clapping. Full-body ep. 008 cast: young, slim."""
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
     fy = 1030
-    z = 1.17
+    z = 1.04
     c.save(); c.translate(-960 * (z - 1), -fy * (z - 1)); c.scale(z, z)
     g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *hx("323A86")); g.add_color_stop_rgb(1, *hx("1D2056"))
     c.set_source(g); c.paint()
@@ -111,12 +159,24 @@ def var_g():
     c.new_path(); c.arc(0, 0, 330, 0, TAU); c.restore(); fs(c, hx("C9A0DC"), 7)
     for (bx, by, col, ch) in ((1180, fy - 30, "FFD23F", "A"), (1250, fy - 22, "3DDC97", "B")):   # toy blocks
         N.rrect(c, bx - 30, by - 60, 60, 60, 6); fs(c, hx(col), 5)
-    N.light_pool(c, 450, fy - 0.68 * 1150 + 150, 190, a=0.45)                         # the phone light round his face
-    P.person(c, "dan24", 430, fy, 0.68, pose="phone", mood=MOOD_DAN, look=(0.4, 1.7))
-    toddler(c, 930, fy, 0.8)                                                           # first steps, towards Dad
-    c.save(); c.translate(1470, 0); c.scale(-1, 1)                                     # mirrored: she points left, at the baby
-    P.person(c, "maya24", 0, fy, 0.66, pose="point_down", mood=MOOD_MAYA, look=(1.3, 0.6))
+    N.light_pool(c, 640, fy - 0.68 * 1150 + 150, 190, a=0.45)                         # the phone light round his face
+    Pd = P.CAST["dan24"]; top_d = -Pd["h"] + 285
+    person_arms(c, "dan24", 640, fy, 0.68, [(-1, (-44, top_d + 250), "grip", 0.0, 0.5),
+                                            (1, (44, top_d + 250), "grip", math.pi, 0.5)],
+                mood=MOOD_DAN, look=(0.0, 1.7))
+    c.save(); c.translate(640, fy); c.scale(0.68, 0.68)                                   # the phone, back to us
+    N.rrect(c, -40, top_d + 150, 80, 140, 14); fs(c, hx("1C1F2B"), 6)
+    c.new_path(); c.arc(-20, top_d + 172, 8, 0, TAU); fs(c, hx("0B0D14"), 3)
+    c.new_path(); c.move_to(-36, top_d + 152); c.line_to(36, top_d + 152); stroke(c, 5, (0.6, 0.85, 1.0))
+    for sx in (-1, 1):                                                                    # fingers over the edges
+        for k in range(3):
+            capsule(c, sx * 40, top_d + 205 + k * 20, sx * 28, top_d + 205 + k * 20, 11, hx(Pd["skin"]), ol=3)
     c.restore()
+    toddler(c, 900, fy, 0.8)                                                           # first steps, towards Dad
+    Pm = P.CAST["maya24"]; top_m = -Pm["h"] + 285; head_m = -Pm["h"] + 135
+    person_arms(c, "maya24", 1400, fy, 0.66, [(1, (300, top_m + 300), "point", None, 0.4),       # points at the baby
+                                              (-1, (-10, top_m + 150), "open", None, 0.6)], # hand on her chest
+                mirror=True, mood=MOOD_MAYA, look=(1.4, 0.8))
     c.restore()
     N.ink_text(c, "\u201cSHE'S WALKING!\u201d", 960, 170, 165, WHITE, ink=13, align="center")
     return s
