@@ -34,6 +34,29 @@ def lamp(c, x, y):
     c.close_path(); fs(c, hx("FFE0A0"), 7)
 
 
+def toddler(c, x, y, k=1.0):
+    """A one-year-old girl taking her first steps (feet at x, y): big round head, short chubby body and limbs,
+    both arms reaching out to the left (towards Dad), leaning forward a little."""
+    pink, skin = hx("FF9EC4"), hx("F3C9A5")
+    c.save(); c.translate(x, y); c.scale(k, k); c.rotate(-0.06)
+    for sx in (-1, 1):                                                       # stubby legs + little socks
+        N.rrect(c, sx * 34 - 24, -120, 48, 100, 22); fs(c, pink, 6)
+        c.new_path(); c.save(); c.translate(sx * 34 - 8, -14); c.scale(1.5, 1.0); c.arc(0, 0, 22, 0, TAU); c.restore()
+        fs(c, WHITE, 6)
+    # arms reaching to the left: short, chubby, open little hands
+    for dy, ang in ((-235, 0.25), (-205, -0.05)):
+        c.save(); c.translate(-40, dy); c.rotate(math.pi + ang)
+        N.rrect(c, 0, -20, 110, 40, 20); fs(c, pink, 6)
+        c.new_path(); c.arc(122, 0, 22, 0, TAU); fs(c, skin, 5)
+        c.restore()
+    # onesie body: round, wider at the bottom (nappy)
+    c.new_path(); c.move_to(-60, -270); c.curve_to(-95, -200, -100, -130, -78, -100)
+    c.line_to(78, -100); c.curve_to(100, -130, 95, -200, 60, -270); c.close_path(); fs(c, pink, 7)
+    c.new_path(); c.arc(0, -205, 13, 0, TAU); c.set_source_rgb(*WHITE); c.fill()            # a heart-ish button
+    c.restore()
+    S.baby_face(c, x - 10 * k, y - 360 * k, 105 * k, mood="happy", bow=True)
+
+
 def var_g():
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
     room(c)
@@ -42,7 +65,7 @@ def var_g():
     N.light_pool(c, 420, 620, 330, a=0.5)
     N.bust(c, "dan30", 420, 560, 1.5, mood="flat", look=(0.0, 0.7))                          # on the sofa, eyes on the phone
     N.phone_back(c, 420, 960, 0.95, hx(P.CAST["dan30"]["skin"]))
-    P.person(c, "leo1", 950, 1000, 1.25, pose="hand_up_small", mood="grin", look=(-1.4, 0.0), P=BABY_GIRL)   # first steps
+    toddler(c, 1010, 1020, 1.25)                                                                # first steps
     N.GLOW = (1.0, 0.85, 0.6)
     N.bust(c, "maya24", 1480, 600, 1.5, mood="grin", look=(-1.4, 0.3))
     N.GLOW = (0.55, 0.8, 1.0)
